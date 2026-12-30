@@ -1,0 +1,275 @@
+gemini-2.0-flash     A+B    n=100 EM=86.00% AST=86.00% SAFE=86.00% V2=86.00%
+gemini-2.0-flash     A+C    n=100 EM=89.00% AST=89.00% SAFE=89.00% V2=89.00%
+gemini-2.0-flash     A+B+C  n=180 EM=90.00% AST=90.00% SAFE=90.00% V2=90.00%
+gemini-2.5-flash     A+B    n=100 EM=89.00% AST=94.00% SAFE=94.00% V2=94.00%
+gemini-2.5-flash     A+C    n=100 EM=82.00% AST=93.00% SAFE=93.00% V2=93.00%
+gemini-2.5-flash     A+B+C  n=180 EM=85.00% AST=93.89% SAFE=93.89% V2=93.89%
+gemini-3.1-flash-lite A+B    n=100 EM=57.00% AST=94.00% SAFE=94.00% V2=95.00%
+gemini-3.1-flash-lite A+C    n=100 EM=51.00% AST=95.00% SAFE=95.00% V2=96.00%
+gemini-3.1-flash-lite A+B+C  n=180 EM=53.89% AST=96.11% SAFE=96.11% V2=96.67%
+gemini-3.5-flash-lite A+B    n=100 EM=57.00% AST=94.00% SAFE=94.00% V2=95.00%
+gemini-3.5-flash-lite A+C    n=100 EM=51.00% AST=96.00% SAFE=96.00% V2=97.00%
+gemini-3.5-flash-lite A+B+C  n=180 EM=53.89% AST=96.11% SAFE=96.11% V2=96.67%
+gpt-5-mini           A+B    n=100 EM=72.00% AST=74.00% SAFE=74.00% V2=75.00%
+gpt-5-mini           A+C    n=100 EM=76.00% AST=78.00% SAFE=79.00% V2=80.00%
+gpt-5-mini           A+B+C  n=180 EM=77.22% AST=78.33% SAFE=78.89% V2=79.44%
+llama-3.3-70b-instruct A+B    n=100 EM=77.00% AST=77.00% SAFE=77.00% V2=77.00%
+llama-3.3-70b-instruct A+C    n=100 EM=72.00% AST=72.00% SAFE=72.00% V2=72.00%
+llama-3.3-70b-instruct A+B+C  n=180 EM=76.11% AST=76.11% SAFE=76.11% V2=76.11%
+Taxonomy: [
+  {
+    "model": "gemini-2.0-flash",
+    "category": "argument_mismatch",
+    "count": 9
+  },
+  {
+    "model": "gemini-2.0-flash",
+    "category": "exact_match",
+    "count": 162
+  },
+  {
+    "model": "gemini-2.0-flash",
+    "category": "extra_calls",
+    "count": 1
+  },
+  {
+    "model": "gemini-2.0-flash",
+    "category": "function_mismatch",
+    "count": 2
+  },
+  {
+    "model": "gemini-2.0-flash",
+    "category": "missing_all_calls",
+    "count": 1
+  },
+  {
+    "model": "gemini-2.0-flash",
+    "category": "missing_some_calls",
+    "count": 1
+  },
+  {
+    "model": "gemini-2.0-flash",
+    "category": "reference_issue",
+    "count": 1
+  },
+  {
+    "model": "gemini-2.0-flash",
+    "category": "unsolicited_calls",
+    "count": 3
+  },
+  {
+    "model": "gemini-2.5-flash",
+    "category": "argument_mismatch",
+    "count": 3
+  },
+  {
+    "model": "gemini-2.5-flash",
+    "category": "exact_match",
+    "count": 153
+  },
+  {
+    "model": "gemini-2.5-flash",
+    "category": "extra_calls",
+    "count": 1
+  },
+  {
+    "model": "gemini-2.5-flash",
+    "category": "format_only",
+    "count": 16
+  },
+  {
+    "model": "gemini-2.5-flash",
+    "category": "function_mismatch",
+    "count": 1
+  },
+  {
+    "model": "gemini-2.5-flash",
+    "category": "missing_all_calls",
+    "count": 4
+  },
+  {
+    "model": "gemini-2.5-flash",
+    "category": "missing_some_calls",
+    "count": 1
+  },
+  {
+    "model": "gemini-2.5-flash",
+    "category": "reference_issue",
+    "count": 1
+  },
+  {
+    "model": "gemini-3.1-flash-lite",
+    "category": "argument_mismatch",
+    "count": 1
+  },
+  {
+    "model": "gemini-3.1-flash-lite",
+    "category": "exact_match",
+    "count": 97
+  },
+  {
+    "model": "gemini-3.1-flash-lite",
+    "category": "extra_calls",
+    "count": 1
+  },
+  {
+    "model": "gemini-3.1-flash-lite",
+    "category": "format_only",
+    "count": 76
+  },
+  {
+    "model": "gemini-3.1-flash-lite",
+    "category": "missing_all_calls",
+    "count": 1
+  },
+  {
+    "model": "gemini-3.1-flash-lite",
+    "category": "reference_issue",
+    "count": 2
+  },
+  {
+    "model": "gemini-3.1-flash-lite",
+    "category": "unsolicited_calls",
+    "count": 2
+  },
+  {
+    "model": "gemini-3.5-flash-lite",
+    "category": "argument_mismatch",
+    "count": 1
+  },
+  {
+    "model": "gemini-3.5-flash-lite",
+    "category": "exact_match",
+    "count": 97
+  },
+  {
+    "model": "gemini-3.5-flash-lite",
+    "category": "extra_calls",
+    "count": 1
+  },
+  {
+    "model": "gemini-3.5-flash-lite",
+    "category": "format_only",
+    "count": 76
+  },
+  {
+    "model": "gemini-3.5-flash-lite",
+    "category": "missing_all_calls",
+    "count": 1
+  },
+  {
+    "model": "gemini-3.5-flash-lite",
+    "category": "reference_issue",
+    "count": 2
+  },
+  {
+    "model": "gemini-3.5-flash-lite",
+    "category": "unsolicited_calls",
+    "count": 2
+  },
+  {
+    "model": "gpt-5-mini",
+    "category": "allowed_reordering",
+    "count": 1
+  },
+  {
+    "model": "gpt-5-mini",
+    "category": "exact_match",
+    "count": 139
+  },
+  {
+    "model": "gpt-5-mini",
+    "category": "extra_calls",
+    "count": 5
+  },
+  {
+    "model": "gpt-5-mini",
+    "category": "format_only",
+    "count": 2
+  },
+  {
+    "model": "gpt-5-mini",
+    "category": "invalid_output_structure",
+    "count": 23
+  },
+  {
+    "model": "gpt-5-mini",
+    "category": "missing_all_calls",
+    "count": 1
+  },
+  {
+    "model": "gpt-5-mini",
+    "category": "missing_some_calls",
+    "count": 2
+  },
+  {
+    "model": "gpt-5-mini",
+    "category": "reference_issue",
+    "count": 2
+  },
+  {
+    "model": "gpt-5-mini",
+    "category": "unsolicited_calls",
+    "count": 5
+  },
+  {
+    "model": "llama-3.3-70b-instruct",
+    "category": "argument_mismatch",
+    "count": 3
+  },
+  {
+    "model": "llama-3.3-70b-instruct",
+    "category": "exact_match",
+    "count": 137
+  },
+  {
+    "model": "llama-3.3-70b-instruct",
+    "category": "extra_calls",
+    "count": 11
+  },
+  {
+    "model": "llama-3.3-70b-instruct",
+    "category": "function_mismatch",
+    "count": 4
+  },
+  {
+    "model": "llama-3.3-70b-instruct",
+    "category": "invalid_output_schema",
+    "count": 4
+  },
+  {
+    "model": "llama-3.3-70b-instruct",
+    "category": "invalid_output_structure",
+    "count": 11
+  },
+  {
+    "model": "llama-3.3-70b-instruct",
+    "category": "missing_all_calls",
+    "count": 5
+  },
+  {
+    "model": "llama-3.3-70b-instruct",
+    "category": "missing_some_calls",
+    "count": 1
+  },
+  {
+    "model": "llama-3.3-70b-instruct",
+    "category": "reference_issue",
+    "count": 1
+  },
+  {
+    "model": "llama-3.3-70b-instruct",
+    "category": "unsolicited_calls",
+    "count": 3
+  }
+]
+Spreadsheet runtime warmup failed during python startup
+Traceback (most recent call last):
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/patches/warm_spreadsheet_runtime_on_startup.py", line 26, in warm_spreadsheet_runtime_on_startup
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 785, in warm_spreadsheet_runtime
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 718, in _warm_feature_flows
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 509, in _warm_drawing_and_image_flows
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/generated/interface/models.py", line 32861, in bring_to_front
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/rpc/remote.py", line 764, in __call__
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/rpc/client.py", line 175, in call
+artifact_tool.rpc.client.RemoteError: Element ordering requires an owning element collection.

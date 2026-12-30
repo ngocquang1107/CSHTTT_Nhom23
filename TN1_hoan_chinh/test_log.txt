@@ -1,0 +1,33 @@
+test_attribute_access (test_scorer.TestScorer.test_attribute_access) ... ok
+test_calls_not_strings (test_scorer.TestScorer.test_calls_not_strings) ... ok
+test_comma_packed_label (test_scorer.TestScorer.test_comma_packed_label) ... ok
+test_duplicate_calls_preserved (test_scorer.TestScorer.test_duplicate_calls_preserved) ... ok
+test_duplicate_counts_reordering (test_scorer.TestScorer.test_duplicate_counts_reordering) ... ok
+test_duplicate_keyword (test_scorer.TestScorer.test_duplicate_keyword) ... ok
+test_empty (test_scorer.TestScorer.test_empty) ... ok
+test_empty_vs_no_output (test_scorer.TestScorer.test_empty_vs_no_output) ... ok
+test_expanded_keyword (test_scorer.TestScorer.test_expanded_keyword) ... ok
+test_expression_not_evaluated (test_scorer.TestScorer.test_expression_not_evaluated) ... ok
+test_float_features (test_scorer.TestScorer.test_float_features) ... ok
+test_id_bool (test_scorer.TestScorer.test_id_bool) ... ok
+test_id_type (test_scorer.TestScorer.test_id_type) ... ok
+test_keyword_order (test_scorer.TestScorer.test_keyword_order) ... ok
+test_missing_id (test_scorer.TestScorer.test_missing_id) ... ok
+test_negative (test_scorer.TestScorer.test_negative) ... ok
+test_nested_call (test_scorer.TestScorer.test_nested_call) ... ok
+test_nested_list_is_not_fixed (test_scorer.TestScorer.test_nested_list_is_not_fixed) ... ok
+test_no_alias_repair (test_scorer.TestScorer.test_no_alias_repair) ... ok
+test_no_blanket_reordering (test_scorer.TestScorer.test_no_blanket_reordering) ... ok
+test_no_extra_arg_dropped (test_scorer.TestScorer.test_no_extra_arg_dropped) ... ok
+test_positional_rejected (test_scorer.TestScorer.test_positional_rejected) ... ok
+test_safe_reordering (test_scorer.TestScorer.test_safe_reordering) ... ok
+test_single_string_not_list (test_scorer.TestScorer.test_single_string_not_list) ... ok
+test_size_limit (test_scorer.TestScorer.test_size_limit) ... ok
+test_unknown_schema (test_scorer.TestScorer.test_unknown_schema) ... ok
+test_whitespace (test_scorer.TestScorer.test_whitespace) ... ok
+test_wrong_id (test_scorer.TestScorer.test_wrong_id) ... ok
+
+----------------------------------------------------------------------
+Ran 28 tests in 0.004s
+
+OK

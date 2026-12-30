@@ -1,0 +1,59 @@
+{
+  "author_archive_comment": "d885fa95eb8872718b5714babc9a7deb609b2303",
+  "archives": {
+    "llm-evaluation-main.zip": "8da6d54feb56a53036758dd1342e6a4bf6a446c966b03ca0481c3c1bac339e44",
+    "thuc_nghiem_giua_ki.zip": "ff35c552c2b1556a4bf0940a35b28b97e49f465e28873a4aca892c18a3dda3e9"
+  },
+  "source_models": {
+    "gemini-2.5-flash": {
+      "origin": "author",
+      "files": [
+        "eval_dataset_a_gemini-2.5-flash.csv",
+        "eval_dataset_b_gemini-2.5-flash.csv",
+        "eval_dataset_c_gemini-2.5-flash.csv"
+      ]
+    },
+    "gpt-5-mini": {
+      "origin": "author",
+      "files": [
+        "eval_dataset_a_gpt-5-mini.csv",
+        "eval_dataset_b_gpt-5-mini.csv",
+        "eval_dataset_c_gpt-5-mini.csv"
+      ]
+    },
+    "gemini-2.0-flash": {
+      "origin": "author",
+      "files": [
+        "Eval Dataset A - Gemini-2.0-flash.csv",
+        "eval_dataset_b_gemini-2.0-flash.csv",
+        "eval_dataset_c_gemini-2.0-flash.csv"
+      ]
+    },
+    "llama-3.3-70b-instruct": {
+      "origin": "author",
+      "files": [
+        "Eval Dataset A - Llama-3.3-70B-Instruct.csv",
+        "Eval Dataset B - Llama-3.3-70B-Instruct.csv",
+        "eval_dataset_c_Llama-3.3-70B-Instruct.csv"
+      ]
+    },
+    "gemini-3.1-flash-lite": {
+      "origin": "group",
+      "files": [
+        "eval_dataset_a_gemini-3.1-flash-lite.csv",
+        "eval_dataset_b_gemini-3.1-flash-lite.csv",
+        "eval_dataset_c_gemini-3.1-flash-lite.csv"
+      ]
+    },
+    "gemini-3.5-flash-lite": {
+      "origin": "group",
+      "files": [
+        "eval_dataset_a_gemini-3.5-flash-lite.csv",
+        "eval_dataset_b_gemini-3.5-flash-lite.csv",
+        "eval_dataset_c_gemini-3.5-flash-lite.csv"
+      ]
+    }
+  },
+  "previous_verified_scoring_fields_match": 360,
+  "model_calls_new": 0
+}

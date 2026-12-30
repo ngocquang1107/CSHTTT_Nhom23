@@ -1,0 +1,181 @@
+﻿split,id,expected_parse
+A,1,['show_ids()']
+A,2,"['show_one(id=34)', 'predict_one(id=34)']"
+A,3,['predict_one(id=92)']
+A,4,['cfes_one(id=33)']
+A,5,"['what_if(id=33, outdoor_temperature=15)']"
+A,6,"['mistake_group(indoor_temperature_min=27, indoor_temperature_max=29)']"
+A,7,"['about_model()', 'about_explainer()']"
+A,8,['explain_group(outdoor_temperature_max=22)']
+A,9,"['predict_new(indoor_temperature=24, outdoor_temperature=19, past_electricity=6800)']"
+A,10,"['count_group(past_electricity_min=6000, past_electricity_max=8000)']"
+A,11,[]
+A,12,['available_functions()']
+A,13,['mistake_one(id=45)']
+A,14,['show_group(past_electricity_max=5000)']
+A,15,[]
+A,16,['predict_group(outdoor_temperature_min=30)']
+A,17,"['about_explainer(), explain_group(indoor_temperature_min=25)']"
+A,18,[]
+A,19,['about_dataset_in_depth()']
+A,20,"['predict_one(id=38)', 'cfes_one(id=38)']"
+B,1,"['predict_one(id=77)', 'explain_one(id=77)']"
+B,2,['mistake_one(id=150)']
+B,3,['show_group(outdoor_temperature_max=20)']
+B,4,"['predict_new(indoor_temperature=28, outdoor_temperature=25, past_electricity=9000)']"
+B,5,['cfes_one(id=21)']
+B,6,"['about_model()', 'model_accuracy()']"
+B,7,"['mistake_group(indoor_temperature_min=29, past_electricity_min=10000)']"
+B,8,"['what_if_one(id=88, past_electricity=7500)']"
+B,9,['available_functions()']
+B,10,['explain_group(past_electricity_min=15000)']
+B,11,[]
+B,12,['about_dataset_in_depth()']
+B,13,"['show_one(id=42)', 'predict_one(id=42)', 'cfes_one(id=42)']"
+B,14,['count_all()']
+B,15,"['explain_group(indoor_temperature_max=25, outdoor_temperature_min=25)']"
+B,16,"['show_group(outdoor_temperature_min=26, outdoor_temperature_max=26)']"
+B,17,"['about_model()', 'about_explainer()']"
+B,18,"['what_if_one(id=300, indoor_temperature=25, outdoor_temperature=20)']"
+B,19,['show_ids()']
+B,20,"['mistake_one(id=99)', 'cfes_one(id=99)']"
+B,21,"['show_one(id=77)', 'explain_one(id=77)']"
+B,22,['model_accuracy()']
+B,23,['predict_one(id=123)']
+B,24,"['count_group(outdoor_temperature_min=25, past_electricity_max=6000)']"
+B,25,"['what_if_one(id=99, indoor_temperature=26)']"
+B,26,"['about_dataset()', 'about_dataset_in_depth()']"
+B,27,['explain_one(id=250)']
+B,28,"['predict_group(indoor_temperature_min=28, indoor_temperature_max=29)']"
+B,29,[]
+B,30,['cfes_one(id=42)']
+B,31,['mistake_group(past_electricity_min=15000)']
+B,32,"['predict_new(indoor_temperature=29.5, outdoor_temperature=24, past_electricity=9000)']"
+B,33,"['show_one(id=300)', 'predict_one(id=300)', 'mistake_one(id=300)']"
+B,34,['show_group(outdoor_temperature_max=20)']
+B,35,"['about_model()', 'about_explainer()']"
+B,36,['mistake_one(id=88)']
+B,37,['explain_group(past_electricity_min=10000)']
+B,38,['available_functions()']
+B,39,['count_all()']
+B,40,"['what_if_one(id=155, outdoor_temperature=20, past_electricity=7000)']"
+B,41,['about_model()']
+B,42,['predict_one(id=101)']
+B,43,"['show_one(id=55)', 'predict_one(id=55)', 'explain_one(id=55)']"
+B,44,['count_group(outdoor_temperature_min=25)']
+B,45,"['what_if_one(id=210, indoor_temperature=26)']"
+B,46,['model_accuracy()']
+B,47,"['show_group(indoor_temperature_min=29, past_electricity_min=10000)']"
+B,48,['explain_one(id=88)']
+B,49,"['predict_new(indoor_temperature=28, outdoor_temperature=22, past_electricity=7500)']"
+B,50,['mistake_group(outdoor_temperature_max=18)']
+B,51,"['about_dataset()', 'about_dataset_in_depth()']"
+B,52,['cfes_one(id=12)']
+B,53,"['explain_group(past_electricity_min=5000, past_electricity_max=5500)']"
+B,54,[]
+B,55,['available_functions()']
+B,56,['mistake_one(id=300)']
+B,57,"['predict_group(indoor_temperature_max=25)', 'explain_group(indoor_temperature_max=25)']"
+B,58,['count_all()']
+B,59,['mistake_group(past_electricity_max=4000)']
+B,60,"['what_if_one(id=7, outdoor_temperature=20)', 'cfes_one(id=7)']"
+B,61,['show_one(id=15)']
+B,62,"['predict_one(id=15)', 'model_accuracy()']"
+B,63,['count_group(outdoor_temperature_min=25)']
+B,64,"['what_if_one(id=101, indoor_temperature=28)']"
+B,65,"['about_dataset()', 'about_dataset_in_depth()']"
+B,66,['predict_group(past_electricity_min=15000)']
+B,67,['explain_group(past_electricity_min=15000)']
+B,68,"['predict_new(indoor_temperature=26, outdoor_temperature=22, past_electricity=6500)']"
+B,69,[]
+B,70,['mistake_one(id=55)']
+B,71,['explain_one(id=55)']
+B,72,['available_functions()']
+B,73,"['show_one(id=200)', 'predict_one(id=200)', 'cfes_one(id=200)']"
+B,74,"['show_group(indoor_temperature_min=25, indoor_temperature_max=26, outdoor_temperature_max=20)', 'mistake_group(indoor_temperature_min=25, indoor_temperature_max=26, outdoor_temperature_max=20)']"
+B,75,['about_model()']
+B,76,['count_all()']
+B,77,[]
+B,78,"['what_if_one(id=75, outdoor_temperature=18)', 'what_if_one(id=75, outdoor_temperature=28)']"
+B,79,"['about_explainer()', 'model_accuracy()']"
+B,80,"['mistake_group(indoor_temperature_min=29, past_electricity_max=6000)']"
+C,1,"['predict_one(id=72)', 'cfes_one(id=72)']"
+C,2,"['predict_group(outdoor_temperature_max=20)', 'explain_group(outdoor_temperature_max=20)']"
+C,3,"['about_dataset()', 'model_accuracy()']"
+C,4,['mistake_one(id=12)']
+C,5,"['predict_group(outdoor_temperature_max=18, past_electricity_min=9000)', 'explain_group(outdoor_temperature_max=18, past_electricity_min=9000)']"
+C,6,"['what_if_one(id=45, indoor_temperature=26.5)']"
+C,7,"['count_group(indoor_temperature_min=28, indoor_temperature_max=29.5, outdoor_temperature_min=27)', 'show_group(indoor_temperature_min=28, indoor_temperature_max=29.5, outdoor_temperature_min=27)']"
+C,8,"['predict_one(id=102)', 'model_accuracy()']"
+C,9,"['count_group(outdoor_temperature_max=20)', 'mistake_group(outdoor_temperature_max=20)']"
+C,10,"['what_if_one(id=7, indoor_temperature=26)']"
+C,11,"['predict_new(indoor_temperature=28.5, outdoor_temperature=22.0, past_electricity=7000)', 'cfes_one(id=3)']"
+C,12,['predict_one(id=14)']
+C,13,"['about_model()', 'model_accuracy()', 'available_functions()', 'about_dataset_in_depth()']"
+C,14,['cfes_one(id=210)']
+C,15,"['predict_group(indoor_temperature_min=26, indoor_temperature_max=28)', 'explain_group(indoor_temperature_min=26, indoor_temperature_max=28)']"
+C,16,"['what_if_one(id=5, outdoor_temperature=18)']"
+C,17,"['count_group(past_electricity_min=10000)', 'show_group(past_electricity_min=10000)']"
+C,18,['mistake_one(id=77)']
+C,19,['mistake_group(outdoor_temperature_max=20)']
+C,20,"['explain_one(id=88)', 'about_explainer()']"
+C,21,"['predict_new(indoor_temperature=27.5, outdoor_temperature=22, past_electricity=7000)', 'count_all()']"
+C,22,"['predict_one(id=72)', 'explain_one(id=72)']"
+C,23,['available_functions()']
+C,24,"['count_group(indoor_temperature_min=28, past_electricity_max=6000)', 'mistake_group(indoor_temperature_min=28, past_electricity_max=6000)']"
+C,25,"['what_if_one(id=15, outdoor_temperature=18)']"
+C,26,['about_dataset_in_depth()']
+C,27,['about_dataset()']
+C,28,"['show_one(id=34)', 'predict_one(id=34)', 'mistake_one(id=34)']"
+C,29,['explain_one(id=92)']
+C,30,"['count_group(outdoor_temperature_min=20, outdoor_temperature_max=25, past_electricity_min=8000)']"
+C,31,"['predict_one(id=18)', 'cfes_one(id=18)']"
+C,32,"['what_if_one(id=101, indoor_temperature=26.5)']"
+C,33,"['predict_group(indoor_temperature_min=29, outdoor_temperature_max=22)', 'explain_group(indoor_temperature_min=29, outdoor_temperature_max=22)']"
+C,34,['available_functions()']
+C,35,"['mistake_group(past_electricity_min=6000, past_electricity_max=7000)']"
+C,36,"['about_dataset()', 'about_model()', 'model_accuracy()']"
+C,37,"['about_dataset_in_depth()', 'about_explainer()']"
+C,38,"['explain_one(id=17)', 'mistake_one(id=17)']"
+C,39,"['count_group(outdoor_temperature_max=20, past_electricity_min=8000)']"
+C,40,['predict_group(indoor_temperature_min=28)']
+C,41,"['predict_new(indoor_temperature=26.5, outdoor_temperature=22, past_electricity=7000)']"
+C,42,"['what_if_one(id=92, outdoor_temperature=18)']"
+C,43,['cfes_one(id=101)']
+C,44,"['show_group(indoor_temperature_min=27, indoor_temperature_max=29)', 'predict_group(indoor_temperature_min=27, indoor_temperature_max=29)']"
+C,45,"['mistake_group(outdoor_temperature_max=18, past_electricity_max=6000)']"
+C,46,['about_dataset()']
+C,47,"['about_model()', 'model_accuracy()']"
+C,48,"['predict_one(id=42)', 'explain_one(id=42)']"
+C,49,"['mistake_group(outdoor_temperature_max=20, past_electricity_min=8000)']"
+C,50,['cfes_one(id=7)']
+C,51,"['what_if_one(id=101, indoor_temperature=26.5)']"
+C,52,"['predict_new(indoor_temperature=28.2, outdoor_temperature=22.0, past_electricity=7000)']"
+C,53,"['predict_group(indoor_temperature_min=27, indoor_temperature_max=29)', 'explain_group(indoor_temperature_min=27, indoor_temperature_max=29)']"
+C,54,['about_dataset_in_depth()']
+C,55,"['predict_group(outdoor_temperature_min=26, past_electricity_max=6000)']"
+C,56,"['predict_one(id=18)', 'explain_one(id=18)', 'model_accuracy()']"
+C,57,"['predict_group(indoor_temperature_min=26, indoor_temperature_max=28)']"
+C,58,['mistake_one(id=77)']
+C,59,"['what_if_one(id=12, outdoor_temperature=18)']"
+C,60,"['predict_new(indoor_temperature=28.5, outdoor_temperature=24, past_electricity=7200)']"
+C,61,['explain_group(past_electricity_max=5000)']
+C,62,['cfes_one(id=105)']
+C,63,"['about_dataset_in_depth()', 'about_model()', 'about_explainer()']"
+C,64,['count_all()']
+C,65,"['show_group(outdoor_temperature_max=20, past_electricity_min=8000)']"
+C,66,"['count_group(outdoor_temperature_max=22, past_electricity_min=6000, past_electricity_max=8000)']"
+C,67,['mistake_one(id=33)']
+C,68,"['what_if_one(id=90, outdoor_temperature=18)']"
+C,69,['explain_group(indoor_temperature_min=29)']
+C,70,"['predict_new(indoor_temperature=27, outdoor_temperature=21.5, past_electricity=6500)']"
+C,71,"['predict_one(id=55)', 'explain_one(id=55)', 'cfes_one(id=55)', 'model_accuracy()']"
+C,72,['predict_group(outdoor_temperature_min=26)']
+C,73,"['show_one(id=12)', 'predict_one(id=12)']"
+C,74,"['mistake_group(indoor_temperature_min=27, indoor_temperature_max=29, outdoor_temperature_max=20)']"
+C,75,"['about_dataset()', 'about_dataset_in_depth()']"
+C,76,"['about_dataset()', 'about_dataset_in_depth()']"
+C,77,"['show_one(id=120)', 'mistake_one(id=120)']"
+C,78,['predict_group(outdoor_temperature_max=20)']
+C,79,"['mistake_group(indoor_temperature_min=27, indoor_temperature_max=29)']"
+C,80,[]
