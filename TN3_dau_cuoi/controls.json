@@ -1,0 +1,35 @@
+[
+  {
+    "case_id": "X01",
+    "dialogue_id": "CONTROL",
+    "turn": 1,
+    "record_id": 55,
+    "stratum": 0,
+    "task": "zero_what_if",
+    "user_input": "Kiểm tra giả định bằng 0 độ C (ngoài miền quan sát, chỉ để kiểm thử mã).",
+    "history": [],
+    "expected_parse": "['what_if_one(id=55, indoor_temperature=0)']"
+  },
+  {
+    "case_id": "X02",
+    "dialogue_id": "CONTROL",
+    "turn": 2,
+    "record_id": null,
+    "stratum": 0,
+    "task": "zero_filter",
+    "user_input": "Đếm số bản ghi có mức tiêu thụ điện trước đó nhỏ hơn 0.",
+    "history": [],
+    "expected_parse": "['count_group(past_electricity_max=0)']"
+  },
+  {
+    "case_id": "X03",
+    "dialogue_id": "CONTROL",
+    "turn": 3,
+    "record_id": 999,
+    "stratum": 0,
+    "task": "invalid_id",
+    "user_input": "Kiểm tra ID không tồn tại.",
+    "history": [],
+    "expected_parse": "['show_one(id=999)']"
+  }
+]

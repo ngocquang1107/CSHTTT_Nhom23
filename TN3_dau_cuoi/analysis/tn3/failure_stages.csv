@@ -1,0 +1,5 @@
+﻿run,mode,stage,count
+gold,gold,none,120
+live_guided,live,none,120
+controls,controls,output_validation,2
+controls,controls,none,1

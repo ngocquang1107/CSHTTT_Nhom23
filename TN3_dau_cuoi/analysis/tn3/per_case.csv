@@ -1,0 +1,244 @@
+﻿run,mode,case_id,dialogue_id,task,expected_parse,generated_parse,M0,M1,M2,backend_executed,all_outputs_verified,task_success,failure_stage,parse_category,api_seconds,backend_and_check_seconds
+gold,gold,D01-T01,D01,show,['show_one(id=85)'],['show_one(id=85)'],1,1,1,1,1,1,none,exact_match,,0.071
+gold,gold,D01-T02,D01,predict_explain,"['predict_one(id=85)', 'explain_one(id=85)']","['predict_one(id=85)', 'explain_one(id=85)']",1,1,1,1,1,1,none,exact_match,,0.0058
+gold,gold,D01-T03,D01,what_if,"['what_if_one(id=85, indoor_temperature=26)']","['what_if_one(id=85, indoor_temperature=26)']",1,1,1,1,1,1,none,exact_match,,0.0035
+gold,gold,D01-T04,D01,error,['mistake_one(id=85)'],['mistake_one(id=85)'],1,1,1,1,1,1,none,exact_match,,0.0011
+gold,gold,D01-T05,D01,counterfactual,['cfes_one(id=85)'],['cfes_one(id=85)'],1,1,1,1,1,1,none,exact_match,,0.0488
+gold,gold,D01-T06,D01,count,['count_group(outdoor_temperature_min=23)'],['count_group(outdoor_temperature_min=23)'],1,1,1,1,1,1,none,exact_match,,0.0006
+gold,gold,D02-T01,D02,show,['show_one(id=171)'],['show_one(id=171)'],1,1,1,1,1,1,none,exact_match,,0.0016
+gold,gold,D02-T02,D02,predict_explain,"['predict_one(id=171)', 'explain_one(id=171)']","['predict_one(id=171)', 'explain_one(id=171)']",1,1,1,1,1,1,none,exact_match,,0.0054
+gold,gold,D02-T03,D02,what_if,"['what_if_one(id=171, outdoor_temperature=21)']","['what_if_one(id=171, outdoor_temperature=21)']",1,1,1,1,1,1,none,exact_match,,0.0026
+gold,gold,D02-T04,D02,error,['mistake_one(id=171)'],['mistake_one(id=171)'],1,1,1,1,1,1,none,exact_match,,0.0011
+gold,gold,D02-T05,D02,counterfactual,['cfes_one(id=171)'],['cfes_one(id=171)'],1,1,1,1,1,1,none,exact_match,,0.048
+gold,gold,D02-T06,D02,count,['count_group(outdoor_temperature_min=25)'],['count_group(outdoor_temperature_min=25)'],1,1,1,1,1,1,none,exact_match,,0.0006
+gold,gold,D03-T01,D03,show,['show_one(id=196)'],['show_one(id=196)'],1,1,1,1,1,1,none,exact_match,,0.0014
+gold,gold,D03-T02,D03,predict_explain,"['predict_one(id=196)', 'explain_one(id=196)']","['predict_one(id=196)', 'explain_one(id=196)']",1,1,1,1,1,1,none,exact_match,,0.0051
+gold,gold,D03-T03,D03,what_if,"['what_if_one(id=196, indoor_temperature=25)']","['what_if_one(id=196, indoor_temperature=25)']",1,1,1,1,1,1,none,exact_match,,0.0027
+gold,gold,D03-T04,D03,error,['mistake_one(id=196)'],['mistake_one(id=196)'],1,1,1,1,1,1,none,exact_match,,0.0011
+gold,gold,D03-T05,D03,counterfactual,['cfes_one(id=196)'],['cfes_one(id=196)'],1,1,1,1,1,1,none,exact_match,,0.0457
+gold,gold,D03-T06,D03,count,['count_group(outdoor_temperature_min=26)'],['count_group(outdoor_temperature_min=26)'],1,1,1,1,1,1,none,exact_match,,0.0006
+gold,gold,D04-T01,D04,show,['show_one(id=221)'],['show_one(id=221)'],1,1,1,1,1,1,none,exact_match,,0.0013
+gold,gold,D04-T02,D04,predict_explain,"['predict_one(id=221)', 'explain_one(id=221)']","['predict_one(id=221)', 'explain_one(id=221)']",1,1,1,1,1,1,none,exact_match,,0.0052
+gold,gold,D04-T03,D04,what_if,"['what_if_one(id=221, outdoor_temperature=24)']","['what_if_one(id=221, outdoor_temperature=24)']",1,1,1,1,1,1,none,exact_match,,0.0024
+gold,gold,D04-T04,D04,error,['mistake_one(id=221)'],['mistake_one(id=221)'],1,1,1,1,1,1,none,exact_match,,0.0011
+gold,gold,D04-T05,D04,counterfactual,['cfes_one(id=221)'],['cfes_one(id=221)'],1,1,1,1,1,1,none,exact_match,,0.0471
+gold,gold,D04-T06,D04,count,['count_group(outdoor_temperature_min=28)'],['count_group(outdoor_temperature_min=28)'],1,1,1,1,1,1,none,exact_match,,0.0007
+gold,gold,D05-T01,D05,show,['show_one(id=349)'],['show_one(id=349)'],1,1,1,1,1,1,none,exact_match,,0.0016
+gold,gold,D05-T02,D05,predict_explain,"['predict_one(id=349)', 'explain_one(id=349)']","['predict_one(id=349)', 'explain_one(id=349)']",1,1,1,1,1,1,none,exact_match,,0.0057
+gold,gold,D05-T03,D05,what_if,"['what_if_one(id=349, indoor_temperature=26)']","['what_if_one(id=349, indoor_temperature=26)']",1,1,1,1,1,1,none,exact_match,,0.0027
+gold,gold,D05-T04,D05,error,['mistake_one(id=349)'],['mistake_one(id=349)'],1,1,1,1,1,1,none,exact_match,,0.0011
+gold,gold,D05-T05,D05,counterfactual,['cfes_one(id=349)'],['cfes_one(id=349)'],1,1,1,1,1,1,none,exact_match,,0.0469
+gold,gold,D05-T06,D05,count,['count_group(outdoor_temperature_min=24)'],['count_group(outdoor_temperature_min=24)'],1,1,1,1,1,1,none,exact_match,,0.0007
+gold,gold,D06-T01,D06,show,['show_one(id=102)'],['show_one(id=102)'],1,1,1,1,1,1,none,exact_match,,0.0015
+gold,gold,D06-T02,D06,predict_explain,"['predict_one(id=102)', 'explain_one(id=102)']","['predict_one(id=102)', 'explain_one(id=102)']",1,1,1,1,1,1,none,exact_match,,0.0049
+gold,gold,D06-T03,D06,what_if,"['what_if_one(id=102, outdoor_temperature=21)']","['what_if_one(id=102, outdoor_temperature=21)']",1,1,1,1,1,1,none,exact_match,,0.0025
+gold,gold,D06-T04,D06,error,['mistake_one(id=102)'],['mistake_one(id=102)'],1,1,1,1,1,1,none,exact_match,,0.0012
+gold,gold,D06-T05,D06,counterfactual,['cfes_one(id=102)'],['cfes_one(id=102)'],1,1,1,1,1,1,none,exact_match,,0.048
+gold,gold,D06-T06,D06,count,['count_group(outdoor_temperature_min=23)'],['count_group(outdoor_temperature_min=23)'],1,1,1,1,1,1,none,exact_match,,0.0006
+gold,gold,D07-T01,D07,show,['show_one(id=243)'],['show_one(id=243)'],1,1,1,1,1,1,none,exact_match,,0.0017
+gold,gold,D07-T02,D07,predict_explain,"['predict_one(id=243)', 'explain_one(id=243)']","['predict_one(id=243)', 'explain_one(id=243)']",1,1,1,1,1,1,none,exact_match,,0.0059
+gold,gold,D07-T03,D07,what_if,"['what_if_one(id=243, indoor_temperature=25)']","['what_if_one(id=243, indoor_temperature=25)']",1,1,1,1,1,1,none,exact_match,,0.0026
+gold,gold,D07-T04,D07,error,['mistake_one(id=243)'],['mistake_one(id=243)'],1,1,1,1,1,1,none,exact_match,,0.0011
+gold,gold,D07-T05,D07,counterfactual,['cfes_one(id=243)'],['cfes_one(id=243)'],1,1,1,1,1,1,none,exact_match,,0.0803
+gold,gold,D07-T06,D07,count,['count_group(outdoor_temperature_min=25)'],['count_group(outdoor_temperature_min=25)'],1,1,1,1,1,1,none,exact_match,,0.0006
+gold,gold,D08-T01,D08,show,['show_one(id=247)'],['show_one(id=247)'],1,1,1,1,1,1,none,exact_match,,0.0016
+gold,gold,D08-T02,D08,predict_explain,"['predict_one(id=247)', 'explain_one(id=247)']","['predict_one(id=247)', 'explain_one(id=247)']",1,1,1,1,1,1,none,exact_match,,0.0057
+gold,gold,D08-T03,D08,what_if,"['what_if_one(id=247, outdoor_temperature=24)']","['what_if_one(id=247, outdoor_temperature=24)']",1,1,1,1,1,1,none,exact_match,,0.0024
+gold,gold,D08-T04,D08,error,['mistake_one(id=247)'],['mistake_one(id=247)'],1,1,1,1,1,1,none,exact_match,,0.0014
+gold,gold,D08-T05,D08,counterfactual,['cfes_one(id=247)'],['cfes_one(id=247)'],1,1,1,1,1,1,none,exact_match,,0.0471
+gold,gold,D08-T06,D08,count,['count_group(outdoor_temperature_min=26)'],['count_group(outdoor_temperature_min=26)'],1,1,1,1,1,1,none,exact_match,,0.0006
+gold,gold,D09-T01,D09,show,['show_one(id=275)'],['show_one(id=275)'],1,1,1,1,1,1,none,exact_match,,0.002
+gold,gold,D09-T02,D09,predict_explain,"['predict_one(id=275)', 'explain_one(id=275)']","['predict_one(id=275)', 'explain_one(id=275)']",1,1,1,1,1,1,none,exact_match,,0.0052
+gold,gold,D09-T03,D09,what_if,"['what_if_one(id=275, indoor_temperature=26)']","['what_if_one(id=275, indoor_temperature=26)']",1,1,1,1,1,1,none,exact_match,,0.0026
+gold,gold,D09-T04,D09,error,['mistake_one(id=275)'],['mistake_one(id=275)'],1,1,1,1,1,1,none,exact_match,,0.0011
+gold,gold,D09-T05,D09,counterfactual,['cfes_one(id=275)'],['cfes_one(id=275)'],1,1,1,1,1,1,none,exact_match,,0.0498
+gold,gold,D09-T06,D09,count,['count_group(outdoor_temperature_min=28)'],['count_group(outdoor_temperature_min=28)'],1,1,1,1,1,1,none,exact_match,,0.0007
+gold,gold,D10-T01,D10,show,['show_one(id=322)'],['show_one(id=322)'],1,1,1,1,1,1,none,exact_match,,0.0018
+gold,gold,D10-T02,D10,predict_explain,"['predict_one(id=322)', 'explain_one(id=322)']","['predict_one(id=322)', 'explain_one(id=322)']",1,1,1,1,1,1,none,exact_match,,0.0051
+gold,gold,D10-T03,D10,what_if,"['what_if_one(id=322, outdoor_temperature=21)']","['what_if_one(id=322, outdoor_temperature=21)']",1,1,1,1,1,1,none,exact_match,,0.0028
+gold,gold,D10-T04,D10,error,['mistake_one(id=322)'],['mistake_one(id=322)'],1,1,1,1,1,1,none,exact_match,,0.0011
+gold,gold,D10-T05,D10,counterfactual,['cfes_one(id=322)'],['cfes_one(id=322)'],1,1,1,1,1,1,none,exact_match,,0.0485
+gold,gold,D10-T06,D10,count,['count_group(outdoor_temperature_min=24)'],['count_group(outdoor_temperature_min=24)'],1,1,1,1,1,1,none,exact_match,,0.0006
+gold,gold,D11-T01,D11,show,['show_one(id=33)'],['show_one(id=33)'],1,1,1,1,1,1,none,exact_match,,0.0015
+gold,gold,D11-T02,D11,predict_explain,"['predict_one(id=33)', 'explain_one(id=33)']","['predict_one(id=33)', 'explain_one(id=33)']",1,1,1,1,1,1,none,exact_match,,0.0058
+gold,gold,D11-T03,D11,what_if,"['what_if_one(id=33, indoor_temperature=25)']","['what_if_one(id=33, indoor_temperature=25)']",1,1,1,1,1,1,none,exact_match,,0.0026
+gold,gold,D11-T04,D11,error,['mistake_one(id=33)'],['mistake_one(id=33)'],1,1,1,1,1,1,none,exact_match,,0.0012
+gold,gold,D11-T05,D11,counterfactual,['cfes_one(id=33)'],['cfes_one(id=33)'],1,1,1,1,1,1,none,exact_match,,0.0479
+gold,gold,D11-T06,D11,count,['count_group(outdoor_temperature_min=23)'],['count_group(outdoor_temperature_min=23)'],1,1,1,1,1,1,none,exact_match,,0.0006
+gold,gold,D12-T01,D12,show,['show_one(id=80)'],['show_one(id=80)'],1,1,1,1,1,1,none,exact_match,,0.0015
+gold,gold,D12-T02,D12,predict_explain,"['predict_one(id=80)', 'explain_one(id=80)']","['predict_one(id=80)', 'explain_one(id=80)']",1,1,1,1,1,1,none,exact_match,,0.0049
+gold,gold,D12-T03,D12,what_if,"['what_if_one(id=80, outdoor_temperature=24)']","['what_if_one(id=80, outdoor_temperature=24)']",1,1,1,1,1,1,none,exact_match,,0.0025
+gold,gold,D12-T04,D12,error,['mistake_one(id=80)'],['mistake_one(id=80)'],1,1,1,1,1,1,none,exact_match,,0.0012
+gold,gold,D12-T05,D12,counterfactual,['cfes_one(id=80)'],['cfes_one(id=80)'],1,1,1,1,1,1,none,exact_match,,0.0475
+gold,gold,D12-T06,D12,count,['count_group(outdoor_temperature_min=25)'],['count_group(outdoor_temperature_min=25)'],1,1,1,1,1,1,none,exact_match,,0.0006
+gold,gold,D13-T01,D13,show,['show_one(id=145)'],['show_one(id=145)'],1,1,1,1,1,1,none,exact_match,,0.0014
+gold,gold,D13-T02,D13,predict_explain,"['predict_one(id=145)', 'explain_one(id=145)']","['predict_one(id=145)', 'explain_one(id=145)']",1,1,1,1,1,1,none,exact_match,,0.0049
+gold,gold,D13-T03,D13,what_if,"['what_if_one(id=145, indoor_temperature=26)']","['what_if_one(id=145, indoor_temperature=26)']",1,1,1,1,1,1,none,exact_match,,0.0025
+gold,gold,D13-T04,D13,error,['mistake_one(id=145)'],['mistake_one(id=145)'],1,1,1,1,1,1,none,exact_match,,0.0011
+gold,gold,D13-T05,D13,counterfactual,['cfes_one(id=145)'],['cfes_one(id=145)'],1,1,1,1,1,1,none,exact_match,,0.0498
+gold,gold,D13-T06,D13,count,['count_group(outdoor_temperature_min=26)'],['count_group(outdoor_temperature_min=26)'],1,1,1,1,1,1,none,exact_match,,0.0006
+gold,gold,D14-T01,D14,show,['show_one(id=146)'],['show_one(id=146)'],1,1,1,1,1,1,none,exact_match,,0.0022
+gold,gold,D14-T02,D14,predict_explain,"['predict_one(id=146)', 'explain_one(id=146)']","['predict_one(id=146)', 'explain_one(id=146)']",1,1,1,1,1,1,none,exact_match,,0.0058
+gold,gold,D14-T03,D14,what_if,"['what_if_one(id=146, outdoor_temperature=21)']","['what_if_one(id=146, outdoor_temperature=21)']",1,1,1,1,1,1,none,exact_match,,0.0025
+gold,gold,D14-T04,D14,error,['mistake_one(id=146)'],['mistake_one(id=146)'],1,1,1,1,1,1,none,exact_match,,0.0011
+gold,gold,D14-T05,D14,counterfactual,['cfes_one(id=146)'],['cfes_one(id=146)'],1,1,1,1,1,1,none,exact_match,,0.0472
+gold,gold,D14-T06,D14,count,['count_group(outdoor_temperature_min=28)'],['count_group(outdoor_temperature_min=28)'],1,1,1,1,1,1,none,exact_match,,0.0006
+gold,gold,D15-T01,D15,show,['show_one(id=268)'],['show_one(id=268)'],1,1,1,1,1,1,none,exact_match,,0.0016
+gold,gold,D15-T02,D15,predict_explain,"['predict_one(id=268)', 'explain_one(id=268)']","['predict_one(id=268)', 'explain_one(id=268)']",1,1,1,1,1,1,none,exact_match,,0.0056
+gold,gold,D15-T03,D15,what_if,"['what_if_one(id=268, indoor_temperature=25)']","['what_if_one(id=268, indoor_temperature=25)']",1,1,1,1,1,1,none,exact_match,,0.0026
+gold,gold,D15-T04,D15,error,['mistake_one(id=268)'],['mistake_one(id=268)'],1,1,1,1,1,1,none,exact_match,,0.0011
+gold,gold,D15-T05,D15,counterfactual,['cfes_one(id=268)'],['cfes_one(id=268)'],1,1,1,1,1,1,none,exact_match,,0.0474
+gold,gold,D15-T06,D15,count,['count_group(outdoor_temperature_min=24)'],['count_group(outdoor_temperature_min=24)'],1,1,1,1,1,1,none,exact_match,,0.0006
+gold,gold,D16-T01,D16,show,['show_one(id=21)'],['show_one(id=21)'],1,1,1,1,1,1,none,exact_match,,0.0017
+gold,gold,D16-T02,D16,predict_explain,"['predict_one(id=21)', 'explain_one(id=21)']","['predict_one(id=21)', 'explain_one(id=21)']",1,1,1,1,1,1,none,exact_match,,0.005
+gold,gold,D16-T03,D16,what_if,"['what_if_one(id=21, outdoor_temperature=24)']","['what_if_one(id=21, outdoor_temperature=24)']",1,1,1,1,1,1,none,exact_match,,0.0027
+gold,gold,D16-T04,D16,error,['mistake_one(id=21)'],['mistake_one(id=21)'],1,1,1,1,1,1,none,exact_match,,0.0011
+gold,gold,D16-T05,D16,counterfactual,['cfes_one(id=21)'],['cfes_one(id=21)'],1,1,1,1,1,1,none,exact_match,,0.0488
+gold,gold,D16-T06,D16,count,['count_group(outdoor_temperature_min=23)'],['count_group(outdoor_temperature_min=23)'],1,1,1,1,1,1,none,exact_match,,0.0007
+gold,gold,D17-T01,D17,show,['show_one(id=41)'],['show_one(id=41)'],1,1,1,1,1,1,none,exact_match,,0.0018
+gold,gold,D17-T02,D17,predict_explain,"['predict_one(id=41)', 'explain_one(id=41)']","['predict_one(id=41)', 'explain_one(id=41)']",1,1,1,1,1,1,none,exact_match,,0.0054
+gold,gold,D17-T03,D17,what_if,"['what_if_one(id=41, indoor_temperature=26)']","['what_if_one(id=41, indoor_temperature=26)']",1,1,1,1,1,1,none,exact_match,,0.0026
+gold,gold,D17-T04,D17,error,['mistake_one(id=41)'],['mistake_one(id=41)'],1,1,1,1,1,1,none,exact_match,,0.0012
+gold,gold,D17-T05,D17,counterfactual,['cfes_one(id=41)'],['cfes_one(id=41)'],1,1,1,1,1,1,none,exact_match,,0.0498
+gold,gold,D17-T06,D17,count,['count_group(outdoor_temperature_min=25)'],['count_group(outdoor_temperature_min=25)'],1,1,1,1,1,1,none,exact_match,,0.0011
+gold,gold,D18-T01,D18,show,['show_one(id=187)'],['show_one(id=187)'],1,1,1,1,1,1,none,exact_match,,0.0015
+gold,gold,D18-T02,D18,predict_explain,"['predict_one(id=187)', 'explain_one(id=187)']","['predict_one(id=187)', 'explain_one(id=187)']",1,1,1,1,1,1,none,exact_match,,0.005
+gold,gold,D18-T03,D18,what_if,"['what_if_one(id=187, outdoor_temperature=21)']","['what_if_one(id=187, outdoor_temperature=21)']",1,1,1,1,1,1,none,exact_match,,0.0026
+gold,gold,D18-T04,D18,error,['mistake_one(id=187)'],['mistake_one(id=187)'],1,1,1,1,1,1,none,exact_match,,0.0011
+gold,gold,D18-T05,D18,counterfactual,['cfes_one(id=187)'],['cfes_one(id=187)'],1,1,1,1,1,1,none,exact_match,,0.05
+gold,gold,D18-T06,D18,count,['count_group(outdoor_temperature_min=26)'],['count_group(outdoor_temperature_min=26)'],1,1,1,1,1,1,none,exact_match,,0.0006
+gold,gold,D19-T01,D19,show,['show_one(id=305)'],['show_one(id=305)'],1,1,1,1,1,1,none,exact_match,,0.0016
+gold,gold,D19-T02,D19,predict_explain,"['predict_one(id=305)', 'explain_one(id=305)']","['predict_one(id=305)', 'explain_one(id=305)']",1,1,1,1,1,1,none,exact_match,,0.0047
+gold,gold,D19-T03,D19,what_if,"['what_if_one(id=305, indoor_temperature=25)']","['what_if_one(id=305, indoor_temperature=25)']",1,1,1,1,1,1,none,exact_match,,0.0029
+gold,gold,D19-T04,D19,error,['mistake_one(id=305)'],['mistake_one(id=305)'],1,1,1,1,1,1,none,exact_match,,0.0011
+gold,gold,D19-T05,D19,counterfactual,['cfes_one(id=305)'],['cfes_one(id=305)'],1,1,1,1,1,1,none,exact_match,,0.0486
+gold,gold,D19-T06,D19,count,['count_group(outdoor_temperature_min=28)'],['count_group(outdoor_temperature_min=28)'],1,1,1,1,1,1,none,exact_match,,0.0006
+gold,gold,D20-T01,D20,show,['show_one(id=356)'],['show_one(id=356)'],1,1,1,1,1,1,none,exact_match,,0.0015
+gold,gold,D20-T02,D20,predict_explain,"['predict_one(id=356)', 'explain_one(id=356)']","['predict_one(id=356)', 'explain_one(id=356)']",1,1,1,1,1,1,none,exact_match,,0.0053
+gold,gold,D20-T03,D20,what_if,"['what_if_one(id=356, outdoor_temperature=24)']","['what_if_one(id=356, outdoor_temperature=24)']",1,1,1,1,1,1,none,exact_match,,0.0025
+gold,gold,D20-T04,D20,error,['mistake_one(id=356)'],['mistake_one(id=356)'],1,1,1,1,1,1,none,exact_match,,0.0013
+gold,gold,D20-T05,D20,counterfactual,['cfes_one(id=356)'],['cfes_one(id=356)'],1,1,1,1,1,1,none,exact_match,,0.0477
+gold,gold,D20-T06,D20,count,['count_group(outdoor_temperature_min=24)'],['count_group(outdoor_temperature_min=24)'],1,1,1,1,1,1,none,exact_match,,0.0008
+live_guided,live,D01-T01,D01,show,['show_one(id=85)'],['show_one(id=85)'],1,1,1,1,1,1,none,exact_match,9.3164,0.0988
+live_guided,live,D01-T02,D01,predict_explain,"['predict_one(id=85)', 'explain_one(id=85)']","['predict_one(id=85)', 'explain_one(id=85)']",1,1,1,1,1,1,none,exact_match,1.045,0.0099
+live_guided,live,D01-T03,D01,what_if,"['what_if_one(id=85, indoor_temperature=26)']","['what_if_one(id=85, indoor_temperature=26.0)']",0,1,1,1,1,1,none,format_only,0.807,0.0046
+live_guided,live,D01-T04,D01,error,['mistake_one(id=85)'],['mistake_one(id=85)'],1,1,1,1,1,1,none,exact_match,14.7054,0.0017
+live_guided,live,D01-T05,D01,counterfactual,['cfes_one(id=85)'],['cfes_one(id=85)'],1,1,1,1,1,1,none,exact_match,1.2237,0.0955
+live_guided,live,D01-T06,D01,count,['count_group(outdoor_temperature_min=23)'],['count_group(outdoor_temperature_min=23.0)'],0,1,1,1,1,1,none,format_only,1.1384,0.0608
+live_guided,live,D02-T01,D02,show,['show_one(id=171)'],['show_one(id=171)'],1,1,1,1,1,1,none,exact_match,10.6925,0.0038
+live_guided,live,D02-T02,D02,predict_explain,"['predict_one(id=171)', 'explain_one(id=171)']","['predict_one(id=171)', 'explain_one(id=171)']",1,1,1,1,1,1,none,exact_match,15.4706,0.0078
+live_guided,live,D02-T03,D02,what_if,"['what_if_one(id=171, outdoor_temperature=21)']","['what_if_one(id=171, outdoor_temperature=21.0)']",0,1,1,1,1,1,none,format_only,1.1186,0.0052
+live_guided,live,D02-T04,D02,error,['mistake_one(id=171)'],['mistake_one(id=171)'],1,1,1,1,1,1,none,exact_match,13.393,0.0616
+live_guided,live,D02-T05,D02,counterfactual,['cfes_one(id=171)'],['cfes_one(id=171)'],1,1,1,1,1,1,none,exact_match,1.2776,0.0555
+live_guided,live,D02-T06,D02,count,['count_group(outdoor_temperature_min=25)'],['count_group(outdoor_temperature_min=25.0)'],0,1,1,1,1,1,none,format_only,7.4977,0.0009
+live_guided,live,D03-T01,D03,show,['show_one(id=196)'],['show_one(id=196)'],1,1,1,1,1,1,none,exact_match,1.223,0.0037
+live_guided,live,D03-T02,D03,predict_explain,"['predict_one(id=196)', 'explain_one(id=196)']","['predict_one(id=196)', 'explain_one(id=196)']",1,1,1,1,1,1,none,exact_match,13.703,0.0063
+live_guided,live,D03-T03,D03,what_if,"['what_if_one(id=196, indoor_temperature=25)']","['what_if_one(id=196, indoor_temperature=25.0)']",0,1,1,1,1,1,none,format_only,0.9106,0.0041
+live_guided,live,D03-T04,D03,error,['mistake_one(id=196)'],['mistake_one(id=196)'],1,1,1,1,1,1,none,exact_match,7.9462,0.002
+live_guided,live,D03-T05,D03,counterfactual,['cfes_one(id=196)'],['cfes_one(id=196)'],1,1,1,1,1,1,none,exact_match,8.6818,0.0587
+live_guided,live,D03-T06,D03,count,['count_group(outdoor_temperature_min=26)'],['count_group(outdoor_temperature_min=26.0)'],0,1,1,1,1,1,none,format_only,0.7803,0.0008
+live_guided,live,D04-T01,D04,show,['show_one(id=221)'],['show_one(id=221)'],1,1,1,1,1,1,none,exact_match,1.103,0.0022
+live_guided,live,D04-T02,D04,predict_explain,"['predict_one(id=221)', 'explain_one(id=221)']","['predict_one(id=221)', 'explain_one(id=221)']",1,1,1,1,1,1,none,exact_match,10.6557,0.0076
+live_guided,live,D04-T03,D04,what_if,"['what_if_one(id=221, outdoor_temperature=24)']","['what_if_one(id=221, outdoor_temperature=24.0)']",0,1,1,1,1,1,none,format_only,10.3424,0.004
+live_guided,live,D04-T04,D04,error,['mistake_one(id=221)'],['mistake_one(id=221)'],1,1,1,1,1,1,none,exact_match,1.0546,0.0019
+live_guided,live,D04-T05,D04,counterfactual,['cfes_one(id=221)'],['cfes_one(id=221)'],1,1,1,1,1,1,none,exact_match,9.6064,0.1296
+live_guided,live,D04-T06,D04,count,['count_group(outdoor_temperature_min=28)'],['count_group(outdoor_temperature_min=28.0)'],0,1,1,1,1,1,none,format_only,9.7059,0.0016
+live_guided,live,D05-T01,D05,show,['show_one(id=349)'],['show_one(id=349)'],1,1,1,1,1,1,none,exact_match,1.0506,0.0058
+live_guided,live,D05-T02,D05,predict_explain,"['predict_one(id=349)', 'explain_one(id=349)']","['predict_one(id=349)', 'explain_one(id=349)']",1,1,1,1,1,1,none,exact_match,1.125,0.059
+live_guided,live,D05-T03,D05,what_if,"['what_if_one(id=349, indoor_temperature=26)']","['what_if_one(id=349, indoor_temperature=26.0)']",0,1,1,1,1,1,none,format_only,1.1665,0.0068
+live_guided,live,D05-T04,D05,error,['mistake_one(id=349)'],['mistake_one(id=349)'],1,1,1,1,1,1,none,exact_match,1.2285,0.0022
+live_guided,live,D05-T05,D05,counterfactual,['cfes_one(id=349)'],['cfes_one(id=349)'],1,1,1,1,1,1,none,exact_match,11.3896,0.0529
+live_guided,live,D05-T06,D05,count,['count_group(outdoor_temperature_min=24)'],['count_group(outdoor_temperature_min=24.0)'],0,1,1,1,1,1,none,format_only,11.455,0.0008
+live_guided,live,D06-T01,D06,show,['show_one(id=102)'],['show_one(id=102)'],1,1,1,1,1,1,none,exact_match,9.154,0.0025
+live_guided,live,D06-T02,D06,predict_explain,"['predict_one(id=102)', 'explain_one(id=102)']","['predict_one(id=102)', 'explain_one(id=102)']",1,1,1,1,1,1,none,exact_match,1.0117,0.0189
+live_guided,live,D06-T03,D06,what_if,"['what_if_one(id=102, outdoor_temperature=21)']","['what_if_one(id=102, outdoor_temperature=21.0)']",0,1,1,1,1,1,none,format_only,10.9585,0.0029
+live_guided,live,D06-T04,D06,error,['mistake_one(id=102)'],['mistake_one(id=102)'],1,1,1,1,1,1,none,exact_match,1.7,0.0014
+live_guided,live,D06-T05,D06,counterfactual,['cfes_one(id=102)'],['cfes_one(id=102)'],1,1,1,1,1,1,none,exact_match,1.0742,0.0657
+live_guided,live,D06-T06,D06,count,['count_group(outdoor_temperature_min=23)'],['count_group(outdoor_temperature_min=23.0)'],0,1,1,1,1,1,none,format_only,1.1981,0.0022
+live_guided,live,D07-T01,D07,show,['show_one(id=243)'],['show_one(id=243)'],1,1,1,1,1,1,none,exact_match,1.0362,0.0018
+live_guided,live,D07-T02,D07,predict_explain,"['predict_one(id=243)', 'explain_one(id=243)']","['predict_one(id=243)', 'explain_one(id=243)']",1,1,1,1,1,1,none,exact_match,1.1404,0.0052
+live_guided,live,D07-T03,D07,what_if,"['what_if_one(id=243, indoor_temperature=25)']","['what_if_one(id=243, indoor_temperature=25.0)']",0,1,1,1,1,1,none,format_only,8.6351,0.0059
+live_guided,live,D07-T04,D07,error,['mistake_one(id=243)'],['mistake_one(id=243)'],1,1,1,1,1,1,none,exact_match,1.1082,0.0014
+live_guided,live,D07-T05,D07,counterfactual,['cfes_one(id=243)'],['cfes_one(id=243)'],1,1,1,1,1,1,none,exact_match,14.8616,0.0697
+live_guided,live,D07-T06,D07,count,['count_group(outdoor_temperature_min=25)'],['count_group(outdoor_temperature_min=25.0)'],0,1,1,1,1,1,none,format_only,0.8942,0.0015
+live_guided,live,D08-T01,D08,show,['show_one(id=247)'],['show_one(id=247)'],1,1,1,1,1,1,none,exact_match,9.788,0.0017
+live_guided,live,D08-T02,D08,predict_explain,"['predict_one(id=247)', 'explain_one(id=247)']","['predict_one(id=247)', 'explain_one(id=247)']",1,1,1,1,1,1,none,exact_match,7.8205,0.0071
+live_guided,live,D08-T03,D08,what_if,"['what_if_one(id=247, outdoor_temperature=24)']","['what_if_one(id=247, outdoor_temperature=24.0)']",0,1,1,1,1,1,none,format_only,0.9495,0.0026
+live_guided,live,D08-T04,D08,error,['mistake_one(id=247)'],['mistake_one(id=247)'],1,1,1,1,1,1,none,exact_match,7.3225,0.003
+live_guided,live,D08-T05,D08,counterfactual,['cfes_one(id=247)'],['cfes_one(id=247)'],1,1,1,1,1,1,none,exact_match,0.8563,0.0514
+live_guided,live,D08-T06,D08,count,['count_group(outdoor_temperature_min=26)'],['count_group(outdoor_temperature_min=26.0)'],0,1,1,1,1,1,none,format_only,0.8274,0.0009
+live_guided,live,D09-T01,D09,show,['show_one(id=275)'],['show_one(id=275)'],1,1,1,1,1,1,none,exact_match,1.314,0.0022
+live_guided,live,D09-T02,D09,predict_explain,"['predict_one(id=275)', 'explain_one(id=275)']","['predict_one(id=275)', 'explain_one(id=275)']",1,1,1,1,1,1,none,exact_match,1.1158,0.0141
+live_guided,live,D09-T03,D09,what_if,"['what_if_one(id=275, indoor_temperature=26)']","['what_if_one(id=275, indoor_temperature=26.0)']",0,1,1,1,1,1,none,format_only,9.7954,0.004
+live_guided,live,D09-T04,D09,error,['mistake_one(id=275)'],['mistake_one(id=275)'],1,1,1,1,1,1,none,exact_match,10.2641,0.0014
+live_guided,live,D09-T05,D09,counterfactual,['cfes_one(id=275)'],['cfes_one(id=275)'],1,1,1,1,1,1,none,exact_match,7.6805,0.0755
+live_guided,live,D09-T06,D09,count,['count_group(outdoor_temperature_min=28)'],['count_group(outdoor_temperature_min=28.0)'],0,1,1,1,1,1,none,format_only,0.7715,0.0008
+live_guided,live,D10-T01,D10,show,['show_one(id=322)'],['show_one(id=322)'],1,1,1,1,1,1,none,exact_match,1.1019,0.0033
+live_guided,live,D10-T02,D10,predict_explain,"['predict_one(id=322)', 'explain_one(id=322)']","['predict_one(id=322)', 'explain_one(id=322)']",1,1,1,1,1,1,none,exact_match,1.1444,0.0071
+live_guided,live,D10-T03,D10,what_if,"['what_if_one(id=322, outdoor_temperature=21)']","['what_if_one(id=322, outdoor_temperature=21.0)']",0,1,1,1,1,1,none,format_only,12.5696,0.0028
+live_guided,live,D10-T04,D10,error,['mistake_one(id=322)'],['mistake_one(id=322)'],1,1,1,1,1,1,none,exact_match,0.845,0.0014
+live_guided,live,D10-T05,D10,counterfactual,['cfes_one(id=322)'],['cfes_one(id=322)'],1,1,1,1,1,1,none,exact_match,13.1249,0.1804
+live_guided,live,D10-T06,D10,count,['count_group(outdoor_temperature_min=24)'],['count_group(outdoor_temperature_min=24.0)'],0,1,1,1,1,1,none,format_only,1.3688,0.0008
+live_guided,live,D11-T01,D11,show,['show_one(id=33)'],['show_one(id=33)'],1,1,1,1,1,1,none,exact_match,1.0129,0.0034
+live_guided,live,D11-T02,D11,predict_explain,"['predict_one(id=33)', 'explain_one(id=33)']","['predict_one(id=33)', 'explain_one(id=33)']",1,1,1,1,1,1,none,exact_match,0.914,0.0062
+live_guided,live,D11-T03,D11,what_if,"['what_if_one(id=33, indoor_temperature=25)']","['what_if_one(id=33, indoor_temperature=25.0)']",0,1,1,1,1,1,none,format_only,1.0882,0.0041
+live_guided,live,D11-T04,D11,error,['mistake_one(id=33)'],['mistake_one(id=33)'],1,1,1,1,1,1,none,exact_match,8.7403,0.0024
+live_guided,live,D11-T05,D11,counterfactual,['cfes_one(id=33)'],['cfes_one(id=33)'],1,1,1,1,1,1,none,exact_match,1.3526,0.0901
+live_guided,live,D11-T06,D11,count,['count_group(outdoor_temperature_min=23)'],['count_group(outdoor_temperature_min=23.0)'],0,1,1,1,1,1,none,format_only,1.0322,0.001
+live_guided,live,D12-T01,D12,show,['show_one(id=80)'],['show_one(id=80)'],1,1,1,1,1,1,none,exact_match,7.5122,0.0033
+live_guided,live,D12-T02,D12,predict_explain,"['predict_one(id=80)', 'explain_one(id=80)']","['predict_one(id=80)', 'explain_one(id=80)']",1,1,1,1,1,1,none,exact_match,11.9826,0.0057
+live_guided,live,D12-T03,D12,what_if,"['what_if_one(id=80, outdoor_temperature=24)']","['what_if_one(id=80, outdoor_temperature=24.0)']",0,1,1,1,1,1,none,format_only,9.2527,0.0027
+live_guided,live,D12-T04,D12,error,['mistake_one(id=80)'],['mistake_one(id=80)'],1,1,1,1,1,1,none,exact_match,1.2395,0.0014
+live_guided,live,D12-T05,D12,counterfactual,['cfes_one(id=80)'],['cfes_one(id=80)'],1,1,1,1,1,1,none,exact_match,1.1206,0.0784
+live_guided,live,D12-T06,D12,count,['count_group(outdoor_temperature_min=25)'],['count_group(outdoor_temperature_min=25.0)'],0,1,1,1,1,1,none,format_only,1.2073,0.0009
+live_guided,live,D13-T01,D13,show,['show_one(id=145)'],['show_one(id=145)'],1,1,1,1,1,1,none,exact_match,0.9413,0.0021
+live_guided,live,D13-T02,D13,predict_explain,"['predict_one(id=145)', 'explain_one(id=145)']","['predict_one(id=145)', 'explain_one(id=145)']",1,1,1,1,1,1,none,exact_match,0.8375,0.0056
+live_guided,live,D13-T03,D13,what_if,"['what_if_one(id=145, indoor_temperature=26)']","['what_if_one(id=145, indoor_temperature=26.0)']",0,1,1,1,1,1,none,format_only,13.4069,0.0933
+live_guided,live,D13-T04,D13,error,['mistake_one(id=145)'],['mistake_one(id=145)'],1,1,1,1,1,1,none,exact_match,12.2204,0.0017
+live_guided,live,D13-T05,D13,counterfactual,['cfes_one(id=145)'],['cfes_one(id=145)'],1,1,1,1,1,1,none,exact_match,1.0656,0.0814
+live_guided,live,D13-T06,D13,count,['count_group(outdoor_temperature_min=26)'],['count_group(outdoor_temperature_min=26.0)'],0,1,1,1,1,1,none,format_only,10.0,0.0596
+live_guided,live,D14-T01,D14,show,['show_one(id=146)'],['show_one(id=146)'],1,1,1,1,1,1,none,exact_match,9.4212,0.0037
+live_guided,live,D14-T02,D14,predict_explain,"['predict_one(id=146)', 'explain_one(id=146)']","['predict_one(id=146)', 'explain_one(id=146)']",1,1,1,1,1,1,none,exact_match,10.3702,0.0068
+live_guided,live,D14-T03,D14,what_if,"['what_if_one(id=146, outdoor_temperature=21)']","['what_if_one(id=146, outdoor_temperature=21.0)']",0,1,1,1,1,1,none,format_only,0.99,0.0045
+live_guided,live,D14-T04,D14,error,['mistake_one(id=146)'],['mistake_one(id=146)'],1,1,1,1,1,1,none,exact_match,7.4834,0.0015
+live_guided,live,D14-T05,D14,counterfactual,['cfes_one(id=146)'],['cfes_one(id=146)'],1,1,1,1,1,1,none,exact_match,1.0892,0.0787
+live_guided,live,D14-T06,D14,count,['count_group(outdoor_temperature_min=28)'],['count_group(outdoor_temperature_min=28.0)'],0,1,1,1,1,1,none,format_only,11.2227,0.0667
+live_guided,live,D15-T01,D15,show,['show_one(id=268)'],['show_one(id=268)'],1,1,1,1,1,1,none,exact_match,1.4311,0.0032
+live_guided,live,D15-T02,D15,predict_explain,"['predict_one(id=268)', 'explain_one(id=268)']","['predict_one(id=268)', 'explain_one(id=268)']",1,1,1,1,1,1,none,exact_match,1.9886,0.0123
+live_guided,live,D15-T03,D15,what_if,"['what_if_one(id=268, indoor_temperature=25)']","['what_if_one(id=268, indoor_temperature=25.0)']",0,1,1,1,1,1,none,format_only,11.7101,0.0054
+live_guided,live,D15-T04,D15,error,['mistake_one(id=268)'],['mistake_one(id=268)'],1,1,1,1,1,1,none,exact_match,1.1919,0.0033
+live_guided,live,D15-T05,D15,counterfactual,['cfes_one(id=268)'],['cfes_one(id=268)'],1,1,1,1,1,1,none,exact_match,0.7958,0.0854
+live_guided,live,D15-T06,D15,count,['count_group(outdoor_temperature_min=24)'],['count_group(outdoor_temperature_min=24.0)'],0,1,1,1,1,1,none,format_only,6.731,0.0019
+live_guided,live,D16-T01,D16,show,['show_one(id=21)'],['show_one(id=21)'],1,1,1,1,1,1,none,exact_match,9.5162,0.0048
+live_guided,live,D16-T02,D16,predict_explain,"['predict_one(id=21)', 'explain_one(id=21)']","['predict_one(id=21)', 'explain_one(id=21)']",1,1,1,1,1,1,none,exact_match,3.4669,0.007
+live_guided,live,D16-T03,D16,what_if,"['what_if_one(id=21, outdoor_temperature=24)']","['what_if_one(id=21, outdoor_temperature=24.0)']",0,1,1,1,1,1,none,format_only,11.2211,0.0042
+live_guided,live,D16-T04,D16,error,['mistake_one(id=21)'],['mistake_one(id=21)'],1,1,1,1,1,1,none,exact_match,9.8345,0.0589
+live_guided,live,D16-T05,D16,counterfactual,['cfes_one(id=21)'],['cfes_one(id=21)'],1,1,1,1,1,1,none,exact_match,4.0274,0.0927
+live_guided,live,D16-T06,D16,count,['count_group(outdoor_temperature_min=23)'],['count_group(outdoor_temperature_min=23.0)'],0,1,1,1,1,1,none,format_only,9.878,0.0023
+live_guided,live,D17-T01,D17,show,['show_one(id=41)'],['show_one(id=41)'],1,1,1,1,1,1,none,exact_match,1.4296,0.0043
+live_guided,live,D17-T02,D17,predict_explain,"['predict_one(id=41)', 'explain_one(id=41)']","['predict_one(id=41)', 'explain_one(id=41)']",1,1,1,1,1,1,none,exact_match,6.9797,0.006
+live_guided,live,D17-T03,D17,what_if,"['what_if_one(id=41, indoor_temperature=26)']","['what_if_one(id=41, indoor_temperature=26.0)']",0,1,1,1,1,1,none,format_only,0.9493,0.005
+live_guided,live,D17-T04,D17,error,['mistake_one(id=41)'],['mistake_one(id=41)'],1,1,1,1,1,1,none,exact_match,10.9404,0.0603
+live_guided,live,D17-T05,D17,counterfactual,['cfes_one(id=41)'],['cfes_one(id=41)'],1,1,1,1,1,1,none,exact_match,1.7508,0.0575
+live_guided,live,D17-T06,D17,count,['count_group(outdoor_temperature_min=25)'],['count_group(outdoor_temperature_min=25.0)'],0,1,1,1,1,1,none,format_only,1.2257,0.0008
+live_guided,live,D18-T01,D18,show,['show_one(id=187)'],['show_one(id=187)'],1,1,1,1,1,1,none,exact_match,11.811,0.0037
+live_guided,live,D18-T02,D18,predict_explain,"['predict_one(id=187)', 'explain_one(id=187)']","['predict_one(id=187)', 'explain_one(id=187)']",1,1,1,1,1,1,none,exact_match,4.2192,0.0055
+live_guided,live,D18-T03,D18,what_if,"['what_if_one(id=187, outdoor_temperature=21)']","['what_if_one(id=187, outdoor_temperature=21.0)']",0,1,1,1,1,1,none,format_only,0.8797,0.0042
+live_guided,live,D18-T04,D18,error,['mistake_one(id=187)'],['mistake_one(id=187)'],1,1,1,1,1,1,none,exact_match,0.7835,0.0018
+live_guided,live,D18-T05,D18,counterfactual,['cfes_one(id=187)'],['cfes_one(id=187)'],1,1,1,1,1,1,none,exact_match,1.6513,0.0546
+live_guided,live,D18-T06,D18,count,['count_group(outdoor_temperature_min=26)'],['count_group(outdoor_temperature_min=26.0)'],0,1,1,1,1,1,none,format_only,0.8378,0.0014
+live_guided,live,D19-T01,D19,show,['show_one(id=305)'],['show_one(id=305)'],1,1,1,1,1,1,none,exact_match,6.4508,0.0021
+live_guided,live,D19-T02,D19,predict_explain,"['predict_one(id=305)', 'explain_one(id=305)']","['predict_one(id=305)', 'explain_one(id=305)']",1,1,1,1,1,1,none,exact_match,1.2044,0.0061
+live_guided,live,D19-T03,D19,what_if,"['what_if_one(id=305, indoor_temperature=25)']","['what_if_one(id=305, indoor_temperature=25.0)']",0,1,1,1,1,1,none,format_only,6.575,0.0048
+live_guided,live,D19-T04,D19,error,['mistake_one(id=305)'],['mistake_one(id=305)'],1,1,1,1,1,1,none,exact_match,7.9102,0.0024
+live_guided,live,D19-T05,D19,counterfactual,['cfes_one(id=305)'],['cfes_one(id=305)'],1,1,1,1,1,1,none,exact_match,1.0782,0.0549
+live_guided,live,D19-T06,D19,count,['count_group(outdoor_temperature_min=28)'],['count_group(outdoor_temperature_min=28.0)'],0,1,1,1,1,1,none,format_only,7.3438,0.0008
+live_guided,live,D20-T01,D20,show,['show_one(id=356)'],['show_one(id=356)'],1,1,1,1,1,1,none,exact_match,0.9988,0.0019
+live_guided,live,D20-T02,D20,predict_explain,"['predict_one(id=356)', 'explain_one(id=356)']","['predict_one(id=356)', 'explain_one(id=356)']",1,1,1,1,1,1,none,exact_match,1.7725,0.0053
+live_guided,live,D20-T03,D20,what_if,"['what_if_one(id=356, outdoor_temperature=24)']","['what_if_one(id=356, outdoor_temperature=24.0)']",0,1,1,1,1,1,none,format_only,7.4145,0.0038
+live_guided,live,D20-T04,D20,error,['mistake_one(id=356)'],['mistake_one(id=356)'],1,1,1,1,1,1,none,exact_match,9.7764,0.0017
+live_guided,live,D20-T05,D20,counterfactual,['cfes_one(id=356)'],['cfes_one(id=356)'],1,1,1,1,1,1,none,exact_match,11.2012,0.063
+live_guided,live,D20-T06,D20,count,['count_group(outdoor_temperature_min=24)'],['count_group(outdoor_temperature_min=24.0)'],0,1,1,1,1,1,none,format_only,0.994,0.0008
+controls,controls,X01,CONTROL,zero_what_if,"['what_if_one(id=55, indoor_temperature=0)']","['what_if_one(id=55, indoor_temperature=0)']",1,1,1,1,0,0,output_validation,exact_match,,0.0819
+controls,controls,X02,CONTROL,zero_filter,['count_group(past_electricity_max=0)'],['count_group(past_electricity_max=0)'],1,1,1,1,0,0,output_validation,exact_match,,0.0004
+controls,controls,X03,CONTROL,invalid_id,['show_one(id=999)'],['show_one(id=999)'],1,1,1,1,1,1,none,exact_match,,0.0004

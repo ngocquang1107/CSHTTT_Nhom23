@@ -1,0 +1,11 @@
+# Suggested isolated Python 3.12 environment; actual installed versions are logged.
+numpy==1.26.4
+pandas==2.2.2
+scikit-learn==1.5.2
+gplearn==0.4.2
+shap==0.46.0
+dice-ml==0.12
+beautifulsoup4>=4.12,<5
+google-genai
+python-dotenv
+pydantic>=2,<3

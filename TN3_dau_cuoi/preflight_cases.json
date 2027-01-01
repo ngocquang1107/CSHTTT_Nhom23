@@ -1,0 +1,88 @@
+[
+  {
+    "case_id": "P55-T01",
+    "dialogue_id": "P55",
+    "turn": 1,
+    "record_id": 55,
+    "stratum": 0,
+    "task": "show",
+    "user_input": "Cho tôi xem dữ liệu của bản ghi ID 55.",
+    "history": [],
+    "expected_parse": "['show_one(id=55)']"
+  },
+  {
+    "case_id": "P55-T02",
+    "dialogue_id": "P55",
+    "turn": 2,
+    "record_id": 55,
+    "stratum": 0,
+    "task": "predict_explain",
+    "user_input": "Mô hình dự đoán mức tiêu thụ điện của bản ghi này là bao nhiêu và hãy giải thích mức đóng góp của các đặc trưng.",
+    "history": [
+      "Cho tôi xem dữ liệu của bản ghi ID 55."
+    ],
+    "expected_parse": "['predict_one(id=55)', 'explain_one(id=55)']"
+  },
+  {
+    "case_id": "P55-T03",
+    "dialogue_id": "P55",
+    "turn": 3,
+    "record_id": 55,
+    "stratum": 0,
+    "task": "what_if",
+    "user_input": "Nếu giữ nguyên các đặc trưng khác và đổi nhiệt độ trong nhà của bản ghi này thành 26 độ C thì dự đoán thay đổi như thế nào?",
+    "history": [
+      "Cho tôi xem dữ liệu của bản ghi ID 55.",
+      "Mô hình dự đoán mức tiêu thụ điện của bản ghi này là bao nhiêu và hãy giải thích mức đóng góp của các đặc trưng."
+    ],
+    "expected_parse": "['what_if_one(id=55, indoor_temperature=26)']"
+  },
+  {
+    "case_id": "P55-T04",
+    "dialogue_id": "P55",
+    "turn": 4,
+    "record_id": 55,
+    "stratum": 0,
+    "task": "error",
+    "user_input": "Quay lại bản ghi gốc: sai số tuyệt đối giữa dự đoán và giá trị thực tế của bản ghi này là bao nhiêu?",
+    "history": [
+      "Cho tôi xem dữ liệu của bản ghi ID 55.",
+      "Mô hình dự đoán mức tiêu thụ điện của bản ghi này là bao nhiêu và hãy giải thích mức đóng góp của các đặc trưng.",
+      "Nếu giữ nguyên các đặc trưng khác và đổi nhiệt độ trong nhà của bản ghi này thành 26 độ C thì dự đoán thay đổi như thế nào?"
+    ],
+    "expected_parse": "['mistake_one(id=55)']"
+  },
+  {
+    "case_id": "P55-T05",
+    "dialogue_id": "P55",
+    "turn": 5,
+    "record_id": 55,
+    "stratum": 0,
+    "task": "counterfactual",
+    "user_input": "Với bản ghi gốc này, hãy tìm các ví dụ phản thực bằng cách thay đổi nhiệt độ để mô hình dự đoán mức tiêu thụ điện thấp hơn.",
+    "history": [
+      "Cho tôi xem dữ liệu của bản ghi ID 55.",
+      "Mô hình dự đoán mức tiêu thụ điện của bản ghi này là bao nhiêu và hãy giải thích mức đóng góp của các đặc trưng.",
+      "Nếu giữ nguyên các đặc trưng khác và đổi nhiệt độ trong nhà của bản ghi này thành 26 độ C thì dự đoán thay đổi như thế nào?",
+      "Quay lại bản ghi gốc: sai số tuyệt đối giữa dự đoán và giá trị thực tế của bản ghi này là bao nhiêu?"
+    ],
+    "expected_parse": "['cfes_one(id=55)']"
+  },
+  {
+    "case_id": "P55-T06",
+    "dialogue_id": "P55",
+    "turn": 6,
+    "record_id": 55,
+    "stratum": 0,
+    "task": "count",
+    "user_input": "Trên toàn bộ tập dữ liệu, có bao nhiêu bản ghi có nhiệt độ ngoài trời lớn hơn 23 độ C?",
+    "history": [
+      "Cho tôi xem dữ liệu của bản ghi ID 55.",
+      "Mô hình dự đoán mức tiêu thụ điện của bản ghi này là bao nhiêu và hãy giải thích mức đóng góp của các đặc trưng.",
+      "Nếu giữ nguyên các đặc trưng khác và đổi nhiệt độ trong nhà của bản ghi này thành 26 độ C thì dự đoán thay đổi như thế nào?",
+      "Quay lại bản ghi gốc: sai số tuyệt đối giữa dự đoán và giá trị thực tế của bản ghi này là bao nhiêu?",
+      "Với bản ghi gốc này, hãy tìm các ví dụ phản thực bằng cách thay đổi nhiệt độ để mô hình dự đoán mức tiêu thụ điện thấp hơn."
+    ],
+    "expected_parse": "['count_group(outdoor_temperature_min=23)']"
+  }
+]

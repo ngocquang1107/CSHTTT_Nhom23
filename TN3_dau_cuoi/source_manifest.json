@@ -1,0 +1,7 @@
+{
+  "instances/energy/data/summer_workday_test.csv": "0018ed013460aa46032500710480ec6d1f955bd00b01741d58b92edd44844539",
+  "instances/energy/model/custom_gp_model.pkl": "4475b72a0756ebd9e559dbb9a25de1b071b502b32f0e6a51cffa7a12802f66db",
+  "instances/energy/executive.py": "396eaf51f2793e5cce8e32d7bd0e7defb4073926058e76ae807c1954920c5f80",
+  "instances/energy/prompt.py": "df41ac56bbdb93c2941b4e3c60e8b7c82f6adb65f357665640782050841fcd65",
+  "instances/energy/functions.json": "2a2e2e6e0dcb80e56545362d5505ee4de3636c5d4fad9816957104e2a3bd5f74"
+}

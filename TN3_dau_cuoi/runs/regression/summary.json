@@ -1,0 +1,18 @@
+[
+  {
+    "suite": "controls",
+    "n": 3,
+    "original_task": 1,
+    "patched_task": 3,
+    "fixed": 2,
+    "regressed": 0
+  },
+  {
+    "suite": "gold",
+    "n": 120,
+    "original_task": 120,
+    "patched_task": 120,
+    "fixed": 0,
+    "regressed": 0
+  }
+]

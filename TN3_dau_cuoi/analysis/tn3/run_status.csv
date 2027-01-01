@@ -1,0 +1,4 @@
+﻿run,mode,planned,completed,ok,invalid_response,api_error_attempts,model_versions
+gold,gold,120,120,120,0,0,
+live_guided,live,120,120,120,0,10,gemini-3.5-flash-lite
+controls,controls,3,3,3,0,0,

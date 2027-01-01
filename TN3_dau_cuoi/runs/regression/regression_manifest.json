@@ -1,0 +1,127 @@
+{
+  "created_utc": "2026-12-30T09:04:31.716136+00:00",
+  "python": "3.12.0 (tags/v3.12.0:0fb18b0, Oct  2 2023, 13:03:39) [MSC v.1935 64 bit (AMD64)]",
+  "versions": {
+    "numpy": "1.26.4",
+    "pandas": "2.2.2",
+    "gplearn": "0.4.2",
+    "scikit-learn": "1.5.2",
+    "shap": "0.46.0",
+    "dice-ml": "0.12",
+    "beautifulsoup4": "4.15.0",
+    "google-genai": "3.12.0",
+    "pydantic": "2.14.4"
+  },
+  "source_sha256": {
+    "instances/energy/data/summer_workday_test.csv": "0018ed013460aa46032500710480ec6d1f955bd00b01741d58b92edd44844539",
+    "instances/energy/model/custom_gp_model.pkl": "4475b72a0756ebd9e559dbb9a25de1b071b502b32f0e6a51cffa7a12802f66db",
+    "instances/energy/executive.py": "396eaf51f2793e5cce8e32d7bd0e7defb4073926058e76ae807c1954920c5f80",
+    "instances/energy/prompt.py": "df41ac56bbdb93c2941b4e3c60e8b7c82f6adb65f357665640782050841fcd65",
+    "instances/energy/functions.json": "2a2e2e6e0dcb80e56545362d5505ee4de3636c5d4fad9816957104e2a3bd5f74"
+  },
+  "original_executive_sha256": "396eaf51f2793e5cce8e32d7bd0e7defb4073926058e76ae807c1954920c5f80",
+  "patched_executive_sha256": "e89aada2e1608d95972d0d57bb3f2b4b649311407cf0a26eb93e87e0a9ae1d6f",
+  "edits": [
+    {
+      "function": "count_group",
+      "line": 108,
+      "before": "if indoor_temperature_min:",
+      "after": "if indoor_temperature_min is not None:"
+    },
+    {
+      "function": "count_group",
+      "line": 110,
+      "before": "if indoor_temperature_max:",
+      "after": "if indoor_temperature_max is not None:"
+    },
+    {
+      "function": "count_group",
+      "line": 112,
+      "before": "if outdoor_temperature_min:",
+      "after": "if outdoor_temperature_min is not None:"
+    },
+    {
+      "function": "count_group",
+      "line": 114,
+      "before": "if outdoor_temperature_max:",
+      "after": "if outdoor_temperature_max is not None:"
+    },
+    {
+      "function": "count_group",
+      "line": 116,
+      "before": "if past_electricity_min:",
+      "after": "if past_electricity_min is not None:"
+    },
+    {
+      "function": "count_group",
+      "line": 118,
+      "before": "if past_electricity_max:",
+      "after": "if past_electricity_max is not None:"
+    },
+    {
+      "function": "_format_group",
+      "line": 392,
+      "before": "if indoor_temperature_min:",
+      "after": "if indoor_temperature_min is not None:"
+    },
+    {
+      "function": "_format_group",
+      "line": 394,
+      "before": "if indoor_temperature_max:",
+      "after": "if indoor_temperature_max is not None:"
+    },
+    {
+      "function": "_format_group",
+      "line": 396,
+      "before": "if outdoor_temperature_min:",
+      "after": "if outdoor_temperature_min is not None:"
+    },
+    {
+      "function": "_format_group",
+      "line": 398,
+      "before": "if outdoor_temperature_max:",
+      "after": "if outdoor_temperature_max is not None:"
+    },
+    {
+      "function": "_format_group",
+      "line": 400,
+      "before": "if past_electricity_min:",
+      "after": "if past_electricity_min is not None:"
+    },
+    {
+      "function": "_format_group",
+      "line": 402,
+      "before": "if past_electricity_max:",
+      "after": "if past_electricity_max is not None:"
+    },
+    {
+      "function": "what_if_one",
+      "line": 370,
+      "before": "if indoor_temperature:",
+      "after": "if indoor_temperature is not None:"
+    },
+    {
+      "function": "what_if_one",
+      "line": 372,
+      "before": "if outdoor_temperature:",
+      "after": "if outdoor_temperature is not None:"
+    },
+    {
+      "function": "what_if_one",
+      "line": 374,
+      "before": "if past_electricity:",
+      "after": "if past_electricity is not None:"
+    }
+  ],
+  "cases_sha256": {
+    "cases.json": "1d4ba1642dac427090eaabe34dfa832a08c818018b4384f435843e85b14fb57f",
+    "controls.json": "9685dc778031035f6fb920d74a36d2a55b02c229e07fe41941915e83506232dc"
+  },
+  "code_sha256": {
+    "run_tn3.py": "5549dbd44f2fd58ca29227a25c7a19a76765ee55bf1e36da01d5eca16e591c9d",
+    "backend_check.py": "49c1ff18f40a84a5e749874aaadb222bb6c00013efa8492f6ae476e0c09865f8",
+    "scorer.py": "ccc37bcb1bb102bc4353e61b5e9d59a7e78f144958e20fe5d4924f24269ea25e"
+  },
+  "regression_script_sha256": "d1713e89c979b494b092224711990bdb01743657bce15444f3263e1a5e4fa139",
+  "api_calls": 0
+}

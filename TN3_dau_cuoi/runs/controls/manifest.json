@@ -1,0 +1,34 @@
+{
+  "mode": "controls",
+  "model": null,
+  "variant": null,
+  "temperature": null,
+  "python": "3.12.0 (tags/v3.12.0:0fb18b0, Oct  2 2023, 13:03:39) [MSC v.1935 64 bit (AMD64)]",
+  "versions": {
+    "numpy": "1.26.4",
+    "pandas": "2.2.2",
+    "gplearn": "0.4.2",
+    "scikit-learn": "1.5.2",
+    "shap": "0.46.0",
+    "dice-ml": "0.12",
+    "beautifulsoup4": "4.15.0",
+    "google-genai": "3.12.0",
+    "pydantic": "2.14.4"
+  },
+  "source_sha256": {
+    "instances/energy/data/summer_workday_test.csv": "0018ed013460aa46032500710480ec6d1f955bd00b01741d58b92edd44844539",
+    "instances/energy/model/custom_gp_model.pkl": "4475b72a0756ebd9e559dbb9a25de1b071b502b32f0e6a51cffa7a12802f66db",
+    "instances/energy/executive.py": "396eaf51f2793e5cce8e32d7bd0e7defb4073926058e76ae807c1954920c5f80",
+    "instances/energy/prompt.py": "df41ac56bbdb93c2941b4e3c60e8b7c82f6adb65f357665640782050841fcd65",
+    "instances/energy/functions.json": "2a2e2e6e0dcb80e56545362d5505ee4de3636c5d4fad9816957104e2a3bd5f74"
+  },
+  "cases_sha256": "9685dc778031035f6fb920d74a36d2a55b02c229e07fe41941915e83506232dc",
+  "case_file": "controls.json",
+  "code_sha256": {
+    "run_tn3.py": "5549dbd44f2fd58ca29227a25c7a19a76765ee55bf1e36da01d5eca16e591c9d",
+    "backend_check.py": "49c1ff18f40a84a5e749874aaadb222bb6c00013efa8492f6ae476e0c09865f8",
+    "scorer.py": "ccc37bcb1bb102bc4353e61b5e9d59a7e78f144958e20fe5d4924f24269ea25e"
+  },
+  "prompts_sha256": null,
+  "backend_program": "add(div(add(X2, X0), div(X0, X1)), div(add(X0, 73937.288), sqrt(X2)))"
+}
