@@ -1,0 +1,10 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "variant": "guided",
+  "seed": 42,
+  "cases_sha256": "39670f9b60d7df449ac33c2ec26bb68d1273bfe37fd27d7a70ffd33fd97c4a8f",
+  "prompts_sha256": "e02468a149e1a22e299550f7e4ef26a2b5bc2a99b2a2c131355692a6a518cb58",
+  "temperature": 0,
+  "response_schema": "function_calls:list[str];freeform_response:str",
+  "runner_sha256": "8044aca83393a55f76c2fdfd00d6ca7719261abe446334683fdfd876ea609a20"
+}

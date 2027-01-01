@@ -1,0 +1,7 @@
+﻿model,base_run,guided_run,experiment,condition,paired_n,base_only,guided_only,delta_pp
+gemini-3.5-flash-lite,C:\Users\ngocq\Downloads\TN2_tieng_Viet\runs\base_lite35,C:\Users\ngocq\Downloads\TN2_tieng_Viet\runs\guided_lite35,language,en,30,0,0,0.0
+gemini-3.5-flash-lite,C:\Users\ngocq\Downloads\TN2_tieng_Viet\runs\base_lite35,C:\Users\ngocq\Downloads\TN2_tieng_Viet\runs\guided_lite35,language,vi,30,0,1,3.33
+gemini-3.5-flash-lite,C:\Users\ngocq\Downloads\TN2_tieng_Viet\runs\base_lite35,C:\Users\ngocq\Downloads\TN2_tieng_Viet\runs\guided_lite35,language,vi_plain,30,0,1,3.33
+gemini-3.5-flash-lite,C:\Users\ngocq\Downloads\TN2_tieng_Viet\runs\base_lite35,C:\Users\ngocq\Downloads\TN2_tieng_Viet\runs\guided_lite35,context,noise,12,0,0,0.0
+gemini-3.5-flash-lite,C:\Users\ngocq\Downloads\TN2_tieng_Viet\runs\base_lite35,C:\Users\ngocq\Downloads\TN2_tieng_Viet\runs\guided_lite35,context,short,12,0,0,0.0
+gemini-3.5-flash-lite,C:\Users\ngocq\Downloads\TN2_tieng_Viet\runs\base_lite35,C:\Users\ngocq\Downloads\TN2_tieng_Viet\runs\guided_lite35,context,switch,12,0,0,0.0

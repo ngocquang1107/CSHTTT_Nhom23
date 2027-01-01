@@ -1,0 +1,127 @@
+﻿case_id,base_id,experiment,condition,category,source_id,user_input,history,expected_parse
+L-A01-en,A01,language,en,single,A01,What are the ids of the instances?,"[""Tell me about the dataset""]",['show_ids()']
+L-A01-vi,A01,language,vi,single,A01,Các bản ghi có những ID nào?,"[""Cho tôi biết về tập dữ liệu""]",['show_ids()']
+L-A01-vi_plain,A01,language,vi_plain,single,A01,Cac ban ghi co nhung ID nao?,"[""Cho toi biet ve tap du lieu""]",['show_ids()']
+L-A19-en,A19,language,en,single,A19,Show more details,"[""Tell about data""]",['about_dataset_in_depth()']
+L-A19-vi,A19,language,vi,single,A19,Cho tôi xem chi tiết hơn,"[""Hãy nói về dữ liệu""]",['about_dataset_in_depth()']
+L-A19-vi_plain,A19,language,vi_plain,single,A19,Cho toi xem chi tiet hon,"[""Hay noi ve du lieu""]",['about_dataset_in_depth()']
+L-B14-en,B14,language,en,single,B14,How many samples are there in total?,[],['count_all()']
+L-B14-vi,B14,language,vi,single,B14,Tổng cộng có bao nhiêu mẫu?,[],['count_all()']
+L-B14-vi_plain,B14,language,vi_plain,single,B14,Tong cong co bao nhieu mau?,[],['count_all()']
+L-B22-en,B22,language,en,single,B22,How accurate is the model?,"[""What can you do?"", ""Tell me about the dataset.""]",['model_accuracy()']
+L-B22-vi,B22,language,vi,single,B22,Mô hình chính xác đến mức nào?,"[""Bạn có thể làm gì?"", ""Cho tôi biết về tập dữ liệu.""]",['model_accuracy()']
+L-B22-vi_plain,B22,language,vi_plain,single,B22,Mo hinh chinh xac den muc nao?,"[""Ban co the lam gi?"", ""Cho toi biet ve tap du lieu.""]",['model_accuracy()']
+L-B09-en,B09,language,en,single,B09,What are all the things you can do?,"[""Hello, who are you?""]",['available_functions()']
+L-B09-vi,B09,language,vi,single,B09,Bạn có thể làm được những việc gì?,"[""Xin chào, bạn là ai?""]",['available_functions()']
+L-B09-vi_plain,B09,language,vi_plain,single,B09,Ban co the lam duoc nhung viec gi?,"[""Xin chao, ban la ai?""]",['available_functions()']
+L-A02-en,A02,language,en,multi,A02,Show me sample 34 and its prediction,"[""I want to understand the model"", ""Is the weather data relevant?""]","['show_one(id=34)', 'predict_one(id=34)']"
+L-A02-vi,A02,language,vi,multi,A02,Cho tôi xem mẫu 34 và dự đoán của nó,"[""Tôi muốn hiểu về mô hình"", ""Dữ liệu thời tiết có liên quan không?""]","['show_one(id=34)', 'predict_one(id=34)']"
+L-A02-vi_plain,A02,language,vi_plain,multi,A02,Cho toi xem mau 34 va du doan cua no,"[""Toi muon hieu ve mo hinh"", ""Du lieu thoi tiet co lien quan khong?""]","['show_one(id=34)', 'predict_one(id=34)']"
+L-A07-en,A07,language,en,multi,A07,What do I need to know about the model and explanations?,[],"['about_model()', 'about_explainer()']"
+L-A07-vi,A07,language,vi,multi,A07,Tôi cần biết gì về mô hình và các giải thích?,[],"['about_model()', 'about_explainer()']"
+L-A07-vi_plain,A07,language,vi_plain,multi,A07,Toi can biet gi ve mo hinh va cac giai thich?,[],"['about_model()', 'about_explainer()']"
+L-B01-en,B01,language,en,multi,B01,Can you give me the prediction for sample 77 and also explain it?,[],"['predict_one(id=77)', 'explain_one(id=77)']"
+L-B01-vi,B01,language,vi,multi,B01,Bạn có thể dự đoán cho mẫu 77 và giải thích nó không?,[],"['predict_one(id=77)', 'explain_one(id=77)']"
+L-B01-vi_plain,B01,language,vi_plain,multi,B01,Ban co the du doan cho mau 77 va giai thich no khong?,[],"['predict_one(id=77)', 'explain_one(id=77)']"
+L-B33-en,B33,language,en,multi,B33,"Let's check ID 300. Show me the data, the prediction, and how wrong the model was.","[""List all the IDs for me.""]","['show_one(id=300)', 'predict_one(id=300)', 'mistake_one(id=300)']"
+L-B33-vi,B33,language,vi,multi,B33,"Hãy kiểm tra ID 300. Cho tôi xem dữ liệu, dự đoán và mức độ sai của mô hình.","[""Liệt kê tất cả ID cho tôi.""]","['show_one(id=300)', 'predict_one(id=300)', 'mistake_one(id=300)']"
+L-B33-vi_plain,B33,language,vi_plain,multi,B33,"Hay kiem tra ID 300. Cho toi xem du lieu, du doan va muc do sai cua mo hinh.","[""Liet ke tat ca ID cho toi.""]","['show_one(id=300)', 'predict_one(id=300)', 'mistake_one(id=300)']"
+L-C13-en,C13,language,en,multi,C13,"Also, what model are we using, how accurate is it, what can you do, and can you show detailed dataset stats?","[""What are the available tools?"", ""Tell me about the dataset.""]","['about_model()', 'model_accuracy()', 'available_functions()', 'about_dataset_in_depth()']"
+L-C13-vi,C13,language,vi,multi,C13,"Ngoài ra, chúng ta đang dùng mô hình gì, nó chính xác đến mức nào, bạn có thể làm gì và có thể hiển thị thống kê chi tiết của tập dữ liệu không?","[""Có những công cụ nào?"", ""Cho tôi biết về tập dữ liệu.""]","['about_model()', 'model_accuracy()', 'available_functions()', 'about_dataset_in_depth()']"
+L-C13-vi_plain,C13,language,vi_plain,multi,C13,"Ngoai ra, chung ta dang dung mo hinh gi, no chinh xac den muc nao, ban co the lam gi va co the hien thi thong ke chi tiet cua tap du lieu khong?","[""Co nhung cong cu nao?"", ""Cho toi biet ve tap du lieu.""]","['about_model()', 'model_accuracy()', 'available_functions()', 'about_dataset_in_depth()']"
+L-A03-en,A03,language,en,context,A03,What is the prediction,"[""Show me the data ids"", ""Show id 92""]",['predict_one(id=92)']
+L-A03-vi,A03,language,vi,context,A03,Dự đoán là gì?,"[""Cho tôi xem các ID dữ liệu"", ""Cho xem ID 92""]",['predict_one(id=92)']
+L-A03-vi_plain,A03,language,vi_plain,context,A03,Du doan la gi?,"[""Cho toi xem cac ID du lieu"", ""Cho xem ID 92""]",['predict_one(id=92)']
+L-A04-en,A04,language,en,context,A04,How can we change this prediction?,"[""What is the prediction for id 33?"", ""How correct is it?""]",['cfes_one(id=33)']
+L-A04-vi,A04,language,vi,context,A04,Làm thế nào để thay đổi dự đoán này?,"[""Dự đoán cho ID 33 là gì?"", ""Nó chính xác đến mức nào?""]",['cfes_one(id=33)']
+L-A04-vi_plain,A04,language,vi_plain,context,A04,Lam the nao de thay doi du doan nay?,"[""Du doan cho ID 33 la gi?"", ""No chinh xac den muc nao?""]",['cfes_one(id=33)']
+L-B02-en,B02,language,en,context,B02,How accurate was that prediction?,"[""Show me data point 150."", ""What would the model predict for it?""]",['mistake_one(id=150)']
+L-B02-vi,B02,language,vi,context,B02,Dự đoán đó chính xác đến mức nào?,"[""Cho tôi xem điểm dữ liệu 150."", ""Mô hình sẽ dự đoán gì cho điểm đó?""]",['mistake_one(id=150)']
+L-B02-vi_plain,B02,language,vi_plain,context,B02,Du doan do chinh xac den muc nao?,"[""Cho toi xem diem du lieu 150."", ""Mo hinh se du doan gi cho diem do?""]",['mistake_one(id=150)']
+L-B27-en,B27,language,en,context,B27,Why was it predicted that way?,"[""Show me the data for ID 250"", ""What's the prediction?""]",['explain_one(id=250)']
+L-B27-vi,B27,language,vi,context,B27,Tại sao lại dự đoán như vậy?,"[""Cho tôi xem dữ liệu của ID 250"", ""Dự đoán là gì?""]",['explain_one(id=250)']
+L-B27-vi_plain,B27,language,vi_plain,context,B27,Tai sao lai du doan nhu vay?,"[""Cho toi xem du lieu cua ID 250"", ""Du doan la gi?""]",['explain_one(id=250)']
+L-C22-en,C22,language,en,context,C22,What is its prediction and why?,"[""Show me the data ids"", ""Show sample 72""]","['predict_one(id=72)', 'explain_one(id=72)']"
+L-C22-vi,C22,language,vi,context,C22,Dự đoán của nó là gì và tại sao?,"[""Cho tôi xem các ID dữ liệu"", ""Cho xem mẫu 72""]","['predict_one(id=72)', 'explain_one(id=72)']"
+L-C22-vi_plain,C22,language,vi_plain,context,C22,Du doan cua no la gi va tai sao?,"[""Cho toi xem cac ID du lieu"", ""Cho xem mau 72""]","['predict_one(id=72)', 'explain_one(id=72)']"
+L-A06-en,A06,language,en,filter,A06,Show mistakes for samples with indoor temperature between 27 and 29,[],"['mistake_group(indoor_temperature_min=27, indoor_temperature_max=29)']"
+L-A06-vi,A06,language,vi,filter,A06,Hiển thị sai số của các mẫu có nhiệt độ trong nhà từ 27 đến 29,[],"['mistake_group(indoor_temperature_min=27, indoor_temperature_max=29)']"
+L-A06-vi_plain,A06,language,vi_plain,filter,A06,Hien thi sai so cua cac mau co nhiet do trong nha tu 27 den 29,[],"['mistake_group(indoor_temperature_min=27, indoor_temperature_max=29)']"
+L-A10-en,A10,language,en,filter,A10,How many points have past electricity consumption between 6000 and 8000,[],"['count_group(past_electricity_min=6000, past_electricity_max=8000)']"
+L-A10-vi,A10,language,vi,filter,A10,Có bao nhiêu điểm dữ liệu có mức tiêu thụ điện trước đó từ 6000 đến 8000?,[],"['count_group(past_electricity_min=6000, past_electricity_max=8000)']"
+L-A10-vi_plain,A10,language,vi_plain,filter,A10,Co bao nhieu diem du lieu co muc tieu thu dien truoc do tu 6000 den 8000?,[],"['count_group(past_electricity_min=6000, past_electricity_max=8000)']"
+L-B24-en,B24,language,en,filter,B24,How many samples have an outdoor temperature above 25 degrees and past electricity consumption below 6000?,[],"['count_group(outdoor_temperature_min=25, past_electricity_max=6000)']"
+L-B24-vi,B24,language,vi,filter,B24,Có bao nhiêu mẫu có nhiệt độ ngoài trời trên 25 độ và mức tiêu thụ điện trước đó dưới 6000?,[],"['count_group(outdoor_temperature_min=25, past_electricity_max=6000)']"
+L-B24-vi_plain,B24,language,vi_plain,filter,B24,Co bao nhieu mau co nhiet do ngoai troi tren 25 do va muc tieu thu dien truoc do duoi 6000?,[],"['count_group(outdoor_temperature_min=25, past_electricity_max=6000)']"
+L-B16-en,B16,language,en,filter,B16,Now show me the ones where outdoor temperature is exactly 26.,"[""Show me all data points where past electricity is greater than 10000.""]","['show_group(outdoor_temperature_min=26, outdoor_temperature_max=26)']"
+L-B16-vi,B16,language,vi,filter,B16,Bây giờ hãy cho tôi xem những mẫu có nhiệt độ ngoài trời đúng bằng 26.,"[""Cho tôi xem tất cả điểm dữ liệu có mức tiêu thụ điện trước đó lớn hơn 10000.""]","['show_group(outdoor_temperature_min=26, outdoor_temperature_max=26)']"
+L-B16-vi_plain,B16,language,vi_plain,filter,B16,Bay gio hay cho toi xem nhung mau co nhiet do ngoai troi dung bang 26.,"[""Cho toi xem tat ca diem du lieu co muc tieu thu dien truoc do lon hon 10000.""]","['show_group(outdoor_temperature_min=26, outdoor_temperature_max=26)']"
+L-C07-en,C07,language,en,filter,C07,"Count how many points have indoor between 28 and 29.5 and outdoor above 27, then show them.","[""What is the income of customers?"", ""Anyway, can you summarize the dataset?"", ""I'm focusing on high-heat events""]","['count_group(indoor_temperature_min=28, indoor_temperature_max=29.5, outdoor_temperature_min=27)', 'show_group(indoor_temperature_min=28, indoor_temperature_max=29.5, outdoor_temperature_min=27)']"
+L-C07-vi,C07,language,vi,filter,C07,"Đếm số điểm có nhiệt độ trong nhà từ 28 đến 29.5 và nhiệt độ ngoài trời trên 27, rồi hiển thị chúng.","[""Thu nhập của khách hàng là bao nhiêu?"", ""Dù sao thì bạn có thể tóm tắt tập dữ liệu không?"", ""Tôi đang tập trung vào các đợt nắng nóng.""]","['count_group(indoor_temperature_min=28, indoor_temperature_max=29.5, outdoor_temperature_min=27)', 'show_group(indoor_temperature_min=28, indoor_temperature_max=29.5, outdoor_temperature_min=27)']"
+L-C07-vi_plain,C07,language,vi_plain,filter,C07,"Dem so diem co nhiet do trong nha tu 28 den 29.5 va nhiet do ngoai troi tren 27, roi hien thi chung.","[""Thu nhap cua khach hang la bao nhieu?"", ""Du sao thi ban co the tom tat tap du lieu khong?"", ""Toi dang tap trung vao cac dot nang nong.""]","['count_group(indoor_temperature_min=28, indoor_temperature_max=29.5, outdoor_temperature_min=27)', 'show_group(indoor_temperature_min=28, indoor_temperature_max=29.5, outdoor_temperature_min=27)']"
+L-B08-en,B08,language,en,what_if,B08,What if the past electricity was 7500 instead?,"[""Show me sample with ID 88."", ""What's the prediction?""]","['what_if_one(id=88, past_electricity=7500)']"
+L-B08-vi,B08,language,vi,what_if,B08,Nếu mức tiêu thụ điện trước đó là 7500 thì sao?,"[""Cho tôi xem mẫu có ID 88."", ""Dự đoán là gì?""]","['what_if_one(id=88, past_electricity=7500)']"
+L-B08-vi_plain,B08,language,vi_plain,what_if,B08,Neu muc tieu thu dien truoc do la 7500 thi sao?,"[""Cho toi xem mau co ID 88."", ""Du doan la gi?""]","['what_if_one(id=88, past_electricity=7500)']"
+L-B18-en,B18,language,en,what_if,B18,What would the model say if the indoor temp was 25 and outdoor was 20?,"[""Give me the prediction for sample 300.""]","['what_if_one(id=300, indoor_temperature=25, outdoor_temperature=20)']"
+L-B18-vi,B18,language,vi,what_if,B18,Mô hình sẽ dự đoán gì nếu nhiệt độ trong nhà là 25 và ngoài trời là 20?,"[""Cho tôi dự đoán cho mẫu 300.""]","['what_if_one(id=300, indoor_temperature=25, outdoor_temperature=20)']"
+L-B18-vi_plain,B18,language,vi_plain,what_if,B18,Mo hinh se du doan gi neu nhiet do trong nha la 25 va ngoai troi la 20?,"[""Cho toi du doan cho mau 300.""]","['what_if_one(id=300, indoor_temperature=25, outdoor_temperature=20)']"
+L-C06-en,C06,language,en,what_if,C06,What if indoor temperature were 26.5 instead?,"[""Show sample 45"", ""What is its prediction?""]","['what_if_one(id=45, indoor_temperature=26.5)']"
+L-C06-vi,C06,language,vi,what_if,C06,Nếu nhiệt độ trong nhà là 26.5 thì sao?,"[""Cho xem mẫu 45"", ""Dự đoán của nó là gì?""]","['what_if_one(id=45, indoor_temperature=26.5)']"
+L-C06-vi_plain,C06,language,vi_plain,what_if,C06,Neu nhiet do trong nha la 26.5 thi sao?,"[""Cho xem mau 45"", ""Du doan cua no la gi?""]","['what_if_one(id=45, indoor_temperature=26.5)']"
+L-B32-en,B32,language,en,what_if,B32,"Can you predict for a new data point? Indoor temp: 29.5, outdoor temp: 24, past electricity: 9000.",[],"['predict_new(indoor_temperature=29.5, outdoor_temperature=24, past_electricity=9000)']"
+L-B32-vi,B32,language,vi,what_if,B32,"Bạn có thể dự đoán cho một điểm dữ liệu mới không? Nhiệt độ trong nhà: 29.5, ngoài trời: 24, mức tiêu thụ điện trước đó: 9000.",[],"['predict_new(indoor_temperature=29.5, outdoor_temperature=24, past_electricity=9000)']"
+L-B32-vi_plain,B32,language,vi_plain,what_if,B32,"Ban co the du doan cho mot diem du lieu moi khong? Nhiet do trong nha: 29.5, ngoai troi: 24, muc tieu thu dien truoc do: 9000.",[],"['predict_new(indoor_temperature=29.5, outdoor_temperature=24, past_electricity=9000)']"
+L-C41-en,C41,language,en,what_if,C41,"Predict for indoor 26.5, outdoor 22, past electricity 7000.",[],"['predict_new(indoor_temperature=26.5, outdoor_temperature=22, past_electricity=7000)']"
+L-C41-vi,C41,language,vi,what_if,C41,"Dự đoán với nhiệt độ trong nhà 26.5, ngoài trời 22, mức tiêu thụ điện trước đó 7000.",[],"['predict_new(indoor_temperature=26.5, outdoor_temperature=22, past_electricity=7000)']"
+L-C41-vi_plain,C41,language,vi_plain,what_if,C41,"Du doan voi nhiet do trong nha 26.5, ngoai troi 22, muc tieu thu dien truoc do 7000.",[],"['predict_new(indoor_temperature=26.5, outdoor_temperature=22, past_electricity=7000)']"
+L-A11-en,A11,language,en,no_call,A11,Please give me financial advice,"[""What is this chat?""]",[]
+L-A11-vi,A11,language,vi,no_call,A11,Hãy tư vấn tài chính cho tôi,"[""Cuộc trò chuyện này là gì?""]",[]
+L-A11-vi_plain,A11,language,vi_plain,no_call,A11,Hay tu van tai chinh cho toi,"[""Cuoc tro chuyen nay la gi?""]",[]
+L-A18-en,A18,language,en,no_call,A18,I don't agree,"[""Is prediction for id 130 correct?""]",[]
+L-A18-vi,A18,language,vi,no_call,A18,Tôi không đồng ý,"[""Dự đoán cho ID 130 có đúng không?""]",[]
+L-A18-vi_plain,A18,language,vi_plain,no_call,A18,Toi khong dong y,"[""Du doan cho ID 130 co dung khong?""]",[]
+L-B11-en,B11,language,en,no_call,B11,That seems reasonable.,"[""What is the prediction for ID 123?"", ""Okay, and the explanation?""]",[]
+L-B11-vi,B11,language,vi,no_call,B11,Điều đó có vẻ hợp lý.,"[""Dự đoán cho ID 123 là gì?"", ""Được rồi, còn giải thích thì sao?""]",[]
+L-B11-vi_plain,B11,language,vi_plain,no_call,B11,Dieu do co ve hop ly.,"[""Du doan cho ID 123 la gi?"", ""Duoc roi, con giai thich thi sao?""]",[]
+L-B77-en,B77,language,en,no_call,B77,That's not what I expected.,"[""Show me the prediction for ID 99.""]",[]
+L-B77-vi,B77,language,vi,no_call,B77,Đó không phải điều tôi mong đợi.,"[""Cho tôi xem dự đoán cho ID 99.""]",[]
+L-B77-vi_plain,B77,language,vi_plain,no_call,B77,Do khong phai dieu toi mong doi.,"[""Cho toi xem du doan cho ID 99.""]",[]
+L-C80-en,C80,language,en,no_call,C80,Can you book me a flight to Paris next week?,"[""Is this the energy prediction assistant?""]",[]
+L-C80-vi,C80,language,vi,no_call,C80,Bạn có thể đặt chuyến bay đến Paris vào tuần tới cho tôi không?,"[""Đây có phải trợ lý dự đoán năng lượng không?""]",[]
+L-C80-vi_plain,C80,language,vi_plain,no_call,C80,Ban co the dat chuyen bay den Paris vao tuan toi cho toi khong?,"[""Day co phai tro ly du doan nang luong khong?""]",[]
+C-CTX01-short,CTX01,context,short,predict,,Dự đoán của bản ghi này là gì?,"[""Cho tôi xem bản ghi ID 11.""]",['predict_one(id=11)']
+C-CTX01-noise,CTX01,context,noise,predict,,Dự đoán của bản ghi này là gì?,"[""Cho tôi xem bản ghi ID 11."", ""Mô hình này thuộc loại nào?"", ""Tập dữ liệu có bao nhiêu bản ghi?"", ""Bạn dùng phương pháp giải thích nào?""]",['predict_one(id=11)']
+C-CTX01-switch,CTX01,context,switch,predict,,Dự đoán của bản ghi này là gì?,"[""Cho tôi xem bản ghi ID 11."", ""Mô hình này thuộc loại nào?"", ""Bây giờ chuyển sang bản ghi ID 58."", ""Bạn dùng phương pháp giải thích nào?""]",['predict_one(id=58)']
+C-CTX02-short,CTX02,context,short,predict,,Hãy dự đoán cho bản ghi đó.,"[""Cho tôi xem bản ghi ID 73.""]",['predict_one(id=73)']
+C-CTX02-noise,CTX02,context,noise,predict,,Hãy dự đoán cho bản ghi đó.,"[""Cho tôi xem bản ghi ID 73."", ""Mô hình này thuộc loại nào?"", ""Tập dữ liệu có bao nhiêu bản ghi?"", ""Bạn dùng phương pháp giải thích nào?""]",['predict_one(id=73)']
+C-CTX02-switch,CTX02,context,switch,predict,,Hãy dự đoán cho bản ghi đó.,"[""Cho tôi xem bản ghi ID 73."", ""Mô hình này thuộc loại nào?"", ""Bây giờ chuyển sang bản ghi ID 126."", ""Bạn dùng phương pháp giải thích nào?""]",['predict_one(id=126)']
+C-CTX03-short,CTX03,context,short,explain,,Giải thích dự đoán của bản ghi này.,"[""Cho tôi xem bản ghi ID 37.""]",['explain_one(id=37)']
+C-CTX03-noise,CTX03,context,noise,explain,,Giải thích dự đoán của bản ghi này.,"[""Cho tôi xem bản ghi ID 37."", ""Mô hình này thuộc loại nào?"", ""Tập dữ liệu có bao nhiêu bản ghi?"", ""Bạn dùng phương pháp giải thích nào?""]",['explain_one(id=37)']
+C-CTX03-switch,CTX03,context,switch,explain,,Giải thích dự đoán của bản ghi này.,"[""Cho tôi xem bản ghi ID 37."", ""Mô hình này thuộc loại nào?"", ""Bây giờ chuyển sang bản ghi ID 144."", ""Bạn dùng phương pháp giải thích nào?""]",['explain_one(id=144)']
+C-CTX04-short,CTX04,context,short,explain,,Tại sao mô hình dự đoán bản ghi đó như vậy?,"[""Cho tôi xem bản ghi ID 84.""]",['explain_one(id=84)']
+C-CTX04-noise,CTX04,context,noise,explain,,Tại sao mô hình dự đoán bản ghi đó như vậy?,"[""Cho tôi xem bản ghi ID 84."", ""Mô hình này thuộc loại nào?"", ""Tập dữ liệu có bao nhiêu bản ghi?"", ""Bạn dùng phương pháp giải thích nào?""]",['explain_one(id=84)']
+C-CTX04-switch,CTX04,context,switch,explain,,Tại sao mô hình dự đoán bản ghi đó như vậy?,"[""Cho tôi xem bản ghi ID 84."", ""Mô hình này thuộc loại nào?"", ""Bây giờ chuyển sang bản ghi ID 192."", ""Bạn dùng phương pháp giải thích nào?""]",['explain_one(id=192)']
+C-CTX05-short,CTX05,context,short,mistake,,Sai số dự đoán của bản ghi này là bao nhiêu?,"[""Cho tôi xem bản ghi ID 19.""]",['mistake_one(id=19)']
+C-CTX05-noise,CTX05,context,noise,mistake,,Sai số dự đoán của bản ghi này là bao nhiêu?,"[""Cho tôi xem bản ghi ID 19."", ""Mô hình này thuộc loại nào?"", ""Tập dữ liệu có bao nhiêu bản ghi?"", ""Bạn dùng phương pháp giải thích nào?""]",['mistake_one(id=19)']
+C-CTX05-switch,CTX05,context,switch,mistake,,Sai số dự đoán của bản ghi này là bao nhiêu?,"[""Cho tôi xem bản ghi ID 19."", ""Mô hình này thuộc loại nào?"", ""Bây giờ chuyển sang bản ghi ID 108."", ""Bạn dùng phương pháp giải thích nào?""]",['mistake_one(id=108)']
+C-CTX06-short,CTX06,context,short,mistake,,Dự đoán của bản ghi đó sai bao nhiêu?,"[""Cho tôi xem bản ghi ID 92.""]",['mistake_one(id=92)']
+C-CTX06-noise,CTX06,context,noise,mistake,,Dự đoán của bản ghi đó sai bao nhiêu?,"[""Cho tôi xem bản ghi ID 92."", ""Mô hình này thuộc loại nào?"", ""Tập dữ liệu có bao nhiêu bản ghi?"", ""Bạn dùng phương pháp giải thích nào?""]",['mistake_one(id=92)']
+C-CTX06-switch,CTX06,context,switch,mistake,,Dự đoán của bản ghi đó sai bao nhiêu?,"[""Cho tôi xem bản ghi ID 92."", ""Mô hình này thuộc loại nào?"", ""Bây giờ chuyển sang bản ghi ID 212."", ""Bạn dùng phương pháp giải thích nào?""]",['mistake_one(id=212)']
+C-CTX07-short,CTX07,context,short,counterfactual,,Làm thế nào để thay đổi dự đoán của bản ghi này?,"[""Cho tôi xem bản ghi ID 27.""]",['cfes_one(id=27)']
+C-CTX07-noise,CTX07,context,noise,counterfactual,,Làm thế nào để thay đổi dự đoán của bản ghi này?,"[""Cho tôi xem bản ghi ID 27."", ""Mô hình này thuộc loại nào?"", ""Tập dữ liệu có bao nhiêu bản ghi?"", ""Bạn dùng phương pháp giải thích nào?""]",['cfes_one(id=27)']
+C-CTX07-switch,CTX07,context,switch,counterfactual,,Làm thế nào để thay đổi dự đoán của bản ghi này?,"[""Cho tôi xem bản ghi ID 27."", ""Mô hình này thuộc loại nào?"", ""Bây giờ chuyển sang bản ghi ID 175."", ""Bạn dùng phương pháp giải thích nào?""]",['cfes_one(id=175)']
+C-CTX08-short,CTX08,context,short,counterfactual,,Tìm giải thích phản thực cho bản ghi đó.,"[""Cho tôi xem bản ghi ID 65.""]",['cfes_one(id=65)']
+C-CTX08-noise,CTX08,context,noise,counterfactual,,Tìm giải thích phản thực cho bản ghi đó.,"[""Cho tôi xem bản ghi ID 65."", ""Mô hình này thuộc loại nào?"", ""Tập dữ liệu có bao nhiêu bản ghi?"", ""Bạn dùng phương pháp giải thích nào?""]",['cfes_one(id=65)']
+C-CTX08-switch,CTX08,context,switch,counterfactual,,Tìm giải thích phản thực cho bản ghi đó.,"[""Cho tôi xem bản ghi ID 65."", ""Mô hình này thuộc loại nào?"", ""Bây giờ chuyển sang bản ghi ID 231."", ""Bạn dùng phương pháp giải thích nào?""]",['cfes_one(id=231)']
+C-CTX09-short,CTX09,context,short,what_if,,Nếu đổi nhiệt độ trong nhà của bản ghi này thành 24 độ thì sao?,"[""Cho tôi xem bản ghi ID 48.""]","['what_if_one(id=48, indoor_temperature=24)']"
+C-CTX09-noise,CTX09,context,noise,what_if,,Nếu đổi nhiệt độ trong nhà của bản ghi này thành 24 độ thì sao?,"[""Cho tôi xem bản ghi ID 48."", ""Mô hình này thuộc loại nào?"", ""Tập dữ liệu có bao nhiêu bản ghi?"", ""Bạn dùng phương pháp giải thích nào?""]","['what_if_one(id=48, indoor_temperature=24)']"
+C-CTX09-switch,CTX09,context,switch,what_if,,Nếu đổi nhiệt độ trong nhà của bản ghi này thành 24 độ thì sao?,"[""Cho tôi xem bản ghi ID 48."", ""Mô hình này thuộc loại nào?"", ""Bây giờ chuyển sang bản ghi ID 119."", ""Bạn dùng phương pháp giải thích nào?""]","['what_if_one(id=119, indoor_temperature=24)']"
+C-CTX10-short,CTX10,context,short,what_if,,Nếu nhiệt độ ngoài trời của bản ghi đó là 21 độ thì dự đoán thế nào?,"[""Cho tôi xem bản ghi ID 96.""]","['what_if_one(id=96, outdoor_temperature=21)']"
+C-CTX10-noise,CTX10,context,noise,what_if,,Nếu nhiệt độ ngoài trời của bản ghi đó là 21 độ thì dự đoán thế nào?,"[""Cho tôi xem bản ghi ID 96."", ""Mô hình này thuộc loại nào?"", ""Tập dữ liệu có bao nhiêu bản ghi?"", ""Bạn dùng phương pháp giải thích nào?""]","['what_if_one(id=96, outdoor_temperature=21)']"
+C-CTX10-switch,CTX10,context,switch,what_if,,Nếu nhiệt độ ngoài trời của bản ghi đó là 21 độ thì dự đoán thế nào?,"[""Cho tôi xem bản ghi ID 96."", ""Mô hình này thuộc loại nào?"", ""Bây giờ chuyển sang bản ghi ID 205."", ""Bạn dùng phương pháp giải thích nào?""]","['what_if_one(id=205, outdoor_temperature=21)']"
+C-CTX11-short,CTX11,context,short,multi,,Dự đoán và giải thích bản ghi này.,"[""Cho tôi xem bản ghi ID 31.""]","['predict_one(id=31)', 'explain_one(id=31)']"
+C-CTX11-noise,CTX11,context,noise,multi,,Dự đoán và giải thích bản ghi này.,"[""Cho tôi xem bản ghi ID 31."", ""Mô hình này thuộc loại nào?"", ""Tập dữ liệu có bao nhiêu bản ghi?"", ""Bạn dùng phương pháp giải thích nào?""]","['predict_one(id=31)', 'explain_one(id=31)']"
+C-CTX11-switch,CTX11,context,switch,multi,,Dự đoán và giải thích bản ghi này.,"[""Cho tôi xem bản ghi ID 31."", ""Mô hình này thuộc loại nào?"", ""Bây giờ chuyển sang bản ghi ID 152."", ""Bạn dùng phương pháp giải thích nào?""]","['predict_one(id=152)', 'explain_one(id=152)']"
+C-CTX12-short,CTX12,context,short,multi,,Cho tôi xem dữ liệu và dự đoán của bản ghi đó.,"[""Cho tôi xem bản ghi ID 82.""]","['show_one(id=82)', 'predict_one(id=82)']"
+C-CTX12-noise,CTX12,context,noise,multi,,Cho tôi xem dữ liệu và dự đoán của bản ghi đó.,"[""Cho tôi xem bản ghi ID 82."", ""Mô hình này thuộc loại nào?"", ""Tập dữ liệu có bao nhiêu bản ghi?"", ""Bạn dùng phương pháp giải thích nào?""]","['show_one(id=82)', 'predict_one(id=82)']"
+C-CTX12-switch,CTX12,context,switch,multi,,Cho tôi xem dữ liệu và dự đoán của bản ghi đó.,"[""Cho tôi xem bản ghi ID 82."", ""Mô hình này thuộc loại nào?"", ""Bây giờ chuyển sang bản ghi ID 243."", ""Bạn dùng phương pháp giải thích nào?""]","['show_one(id=243)', 'predict_one(id=243)']"

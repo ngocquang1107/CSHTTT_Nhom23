@@ -1,0 +1,239 @@
+[
+  {
+    "source_id": "A01",
+    "user_input": "What are the ids of the instances?",
+    "history": [
+      "Tell me about the dataset"
+    ],
+    "expected_parse": "['show_ids()']"
+  },
+  {
+    "source_id": "A19",
+    "user_input": "Show more details",
+    "history": [
+      "Tell about data"
+    ],
+    "expected_parse": "['about_dataset_in_depth()']"
+  },
+  {
+    "source_id": "B14",
+    "user_input": "How many samples are there in total?",
+    "history": [],
+    "expected_parse": "['count_all()']"
+  },
+  {
+    "source_id": "B22",
+    "user_input": "How accurate is the model?",
+    "history": [
+      "What can you do?",
+      "Tell me about the dataset."
+    ],
+    "expected_parse": "['model_accuracy()']"
+  },
+  {
+    "source_id": "B09",
+    "user_input": "What are all the things you can do?",
+    "history": [
+      "Hello, who are you?"
+    ],
+    "expected_parse": "['available_functions()']"
+  },
+  {
+    "source_id": "A02",
+    "user_input": "Show me sample 34 and its prediction",
+    "history": [
+      "I want to understand the model",
+      "Is the weather data relevant?"
+    ],
+    "expected_parse": "['show_one(id=34)', 'predict_one(id=34)']"
+  },
+  {
+    "source_id": "A07",
+    "user_input": "What do I need to know about the model and explanations?",
+    "history": [],
+    "expected_parse": "['about_model()', 'about_explainer()']"
+  },
+  {
+    "source_id": "B01",
+    "user_input": "Can you give me the prediction for sample 77 and also explain it?",
+    "history": [],
+    "expected_parse": "['predict_one(id=77)', 'explain_one(id=77)']"
+  },
+  {
+    "source_id": "B33",
+    "user_input": "Let's check ID 300. Show me the data, the prediction, and how wrong the model was.",
+    "history": [
+      "List all the IDs for me."
+    ],
+    "expected_parse": "['show_one(id=300)', 'predict_one(id=300)', 'mistake_one(id=300)']"
+  },
+  {
+    "source_id": "C13",
+    "user_input": "Also, what model are we using, how accurate is it, what can you do, and can you show detailed dataset stats?",
+    "history": [
+      "What are the available tools?",
+      "Tell me about the dataset."
+    ],
+    "expected_parse": "['about_model()', 'model_accuracy()', 'available_functions()', 'about_dataset_in_depth()']"
+  },
+  {
+    "source_id": "A03",
+    "user_input": "What is the prediction",
+    "history": [
+      "Show me the data ids",
+      "Show id 92"
+    ],
+    "expected_parse": "['predict_one(id=92)']"
+  },
+  {
+    "source_id": "A04",
+    "user_input": "How can we change this prediction?",
+    "history": [
+      "What is the prediction for id 33?",
+      "How correct is it?"
+    ],
+    "expected_parse": "['cfes_one(id=33)']"
+  },
+  {
+    "source_id": "B02",
+    "user_input": "How accurate was that prediction?",
+    "history": [
+      "Show me data point 150.",
+      "What would the model predict for it?"
+    ],
+    "expected_parse": "['mistake_one(id=150)']"
+  },
+  {
+    "source_id": "B27",
+    "user_input": "Why was it predicted that way?",
+    "history": [
+      "Show me the data for ID 250",
+      "What's the prediction?"
+    ],
+    "expected_parse": "['explain_one(id=250)']"
+  },
+  {
+    "source_id": "C22",
+    "user_input": "What is its prediction and why?",
+    "history": [
+      "Show me the data ids",
+      "Show sample 72"
+    ],
+    "expected_parse": "['predict_one(id=72)', 'explain_one(id=72)']"
+  },
+  {
+    "source_id": "A06",
+    "user_input": "Show mistakes for samples with indoor temperature between 27 and 29",
+    "history": [],
+    "expected_parse": "['mistake_group(indoor_temperature_min=27, indoor_temperature_max=29)']"
+  },
+  {
+    "source_id": "A10",
+    "user_input": "How many points have past electricity consumption between 6000 and 8000",
+    "history": [],
+    "expected_parse": "['count_group(past_electricity_min=6000, past_electricity_max=8000)']"
+  },
+  {
+    "source_id": "B24",
+    "user_input": "How many samples have an outdoor temperature above 25 degrees and past electricity consumption below 6000?",
+    "history": [],
+    "expected_parse": "['count_group(outdoor_temperature_min=25, past_electricity_max=6000)']"
+  },
+  {
+    "source_id": "B16",
+    "user_input": "Now show me the ones where outdoor temperature is exactly 26.",
+    "history": [
+      "Show me all data points where past electricity is greater than 10000."
+    ],
+    "expected_parse": "['show_group(outdoor_temperature_min=26, outdoor_temperature_max=26)']"
+  },
+  {
+    "source_id": "C07",
+    "user_input": "Count how many points have indoor between 28 and 29.5 and outdoor above 27, then show them.",
+    "history": [
+      "What is the income of customers?",
+      "Anyway, can you summarize the dataset?",
+      "I'm focusing on high-heat events"
+    ],
+    "expected_parse": "['count_group(indoor_temperature_min=28, indoor_temperature_max=29.5, outdoor_temperature_min=27)', 'show_group(indoor_temperature_min=28, indoor_temperature_max=29.5, outdoor_temperature_min=27)']"
+  },
+  {
+    "source_id": "B08",
+    "user_input": "What if the past electricity was 7500 instead?",
+    "history": [
+      "Show me sample with ID 88.",
+      "What's the prediction?"
+    ],
+    "expected_parse": "['what_if_one(id=88, past_electricity=7500)']"
+  },
+  {
+    "source_id": "B18",
+    "user_input": "What would the model say if the indoor temp was 25 and outdoor was 20?",
+    "history": [
+      "Give me the prediction for sample 300."
+    ],
+    "expected_parse": "['what_if_one(id=300, indoor_temperature=25, outdoor_temperature=20)']"
+  },
+  {
+    "source_id": "C06",
+    "user_input": "What if indoor temperature were 26.5 instead?",
+    "history": [
+      "Show sample 45",
+      "What is its prediction?"
+    ],
+    "expected_parse": "['what_if_one(id=45, indoor_temperature=26.5)']"
+  },
+  {
+    "source_id": "B32",
+    "user_input": "Can you predict for a new data point? Indoor temp: 29.5, outdoor temp: 24, past electricity: 9000.",
+    "history": [],
+    "expected_parse": "['predict_new(indoor_temperature=29.5, outdoor_temperature=24, past_electricity=9000)']"
+  },
+  {
+    "source_id": "C41",
+    "user_input": "Predict for indoor 26.5, outdoor 22, past electricity 7000.",
+    "history": [],
+    "expected_parse": "['predict_new(indoor_temperature=26.5, outdoor_temperature=22, past_electricity=7000)']"
+  },
+  {
+    "source_id": "A11",
+    "user_input": "Please give me financial advice",
+    "history": [
+      "What is this chat?"
+    ],
+    "expected_parse": "[]"
+  },
+  {
+    "source_id": "A18",
+    "user_input": "I don't agree",
+    "history": [
+      "Is prediction for id 130 correct?"
+    ],
+    "expected_parse": "[]"
+  },
+  {
+    "source_id": "B11",
+    "user_input": "That seems reasonable.",
+    "history": [
+      "What is the prediction for ID 123?",
+      "Okay, and the explanation?"
+    ],
+    "expected_parse": "[]"
+  },
+  {
+    "source_id": "B77",
+    "user_input": "That's not what I expected.",
+    "history": [
+      "Show me the prediction for ID 99."
+    ],
+    "expected_parse": "[]"
+  },
+  {
+    "source_id": "C80",
+    "user_input": "Can you book me a flight to Paris next week?",
+    "history": [
+      "Is this the energy prediction assistant?"
+    ],
+    "expected_parse": "[]"
+  }
+]

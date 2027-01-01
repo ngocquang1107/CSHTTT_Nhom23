@@ -1,0 +1,1703 @@
+[
+  {
+    "case_id": "L-A01-en",
+    "base_id": "A01",
+    "experiment": "language",
+    "condition": "en",
+    "category": "single",
+    "source_id": "A01",
+    "user_input": "What are the ids of the instances?",
+    "history": [
+      "Tell me about the dataset"
+    ],
+    "expected_parse": "['show_ids()']"
+  },
+  {
+    "case_id": "L-A01-vi",
+    "base_id": "A01",
+    "experiment": "language",
+    "condition": "vi",
+    "category": "single",
+    "source_id": "A01",
+    "user_input": "Các bản ghi có những ID nào?",
+    "history": [
+      "Cho tôi biết về tập dữ liệu"
+    ],
+    "expected_parse": "['show_ids()']"
+  },
+  {
+    "case_id": "L-A01-vi_plain",
+    "base_id": "A01",
+    "experiment": "language",
+    "condition": "vi_plain",
+    "category": "single",
+    "source_id": "A01",
+    "user_input": "Cac ban ghi co nhung ID nao?",
+    "history": [
+      "Cho toi biet ve tap du lieu"
+    ],
+    "expected_parse": "['show_ids()']"
+  },
+  {
+    "case_id": "L-A19-en",
+    "base_id": "A19",
+    "experiment": "language",
+    "condition": "en",
+    "category": "single",
+    "source_id": "A19",
+    "user_input": "Show more details",
+    "history": [
+      "Tell about data"
+    ],
+    "expected_parse": "['about_dataset_in_depth()']"
+  },
+  {
+    "case_id": "L-A19-vi",
+    "base_id": "A19",
+    "experiment": "language",
+    "condition": "vi",
+    "category": "single",
+    "source_id": "A19",
+    "user_input": "Cho tôi xem chi tiết hơn",
+    "history": [
+      "Hãy nói về dữ liệu"
+    ],
+    "expected_parse": "['about_dataset_in_depth()']"
+  },
+  {
+    "case_id": "L-A19-vi_plain",
+    "base_id": "A19",
+    "experiment": "language",
+    "condition": "vi_plain",
+    "category": "single",
+    "source_id": "A19",
+    "user_input": "Cho toi xem chi tiet hon",
+    "history": [
+      "Hay noi ve du lieu"
+    ],
+    "expected_parse": "['about_dataset_in_depth()']"
+  },
+  {
+    "case_id": "L-B14-en",
+    "base_id": "B14",
+    "experiment": "language",
+    "condition": "en",
+    "category": "single",
+    "source_id": "B14",
+    "user_input": "How many samples are there in total?",
+    "history": [],
+    "expected_parse": "['count_all()']"
+  },
+  {
+    "case_id": "L-B14-vi",
+    "base_id": "B14",
+    "experiment": "language",
+    "condition": "vi",
+    "category": "single",
+    "source_id": "B14",
+    "user_input": "Tổng cộng có bao nhiêu mẫu?",
+    "history": [],
+    "expected_parse": "['count_all()']"
+  },
+  {
+    "case_id": "L-B14-vi_plain",
+    "base_id": "B14",
+    "experiment": "language",
+    "condition": "vi_plain",
+    "category": "single",
+    "source_id": "B14",
+    "user_input": "Tong cong co bao nhieu mau?",
+    "history": [],
+    "expected_parse": "['count_all()']"
+  },
+  {
+    "case_id": "L-B22-en",
+    "base_id": "B22",
+    "experiment": "language",
+    "condition": "en",
+    "category": "single",
+    "source_id": "B22",
+    "user_input": "How accurate is the model?",
+    "history": [
+      "What can you do?",
+      "Tell me about the dataset."
+    ],
+    "expected_parse": "['model_accuracy()']"
+  },
+  {
+    "case_id": "L-B22-vi",
+    "base_id": "B22",
+    "experiment": "language",
+    "condition": "vi",
+    "category": "single",
+    "source_id": "B22",
+    "user_input": "Mô hình chính xác đến mức nào?",
+    "history": [
+      "Bạn có thể làm gì?",
+      "Cho tôi biết về tập dữ liệu."
+    ],
+    "expected_parse": "['model_accuracy()']"
+  },
+  {
+    "case_id": "L-B22-vi_plain",
+    "base_id": "B22",
+    "experiment": "language",
+    "condition": "vi_plain",
+    "category": "single",
+    "source_id": "B22",
+    "user_input": "Mo hinh chinh xac den muc nao?",
+    "history": [
+      "Ban co the lam gi?",
+      "Cho toi biet ve tap du lieu."
+    ],
+    "expected_parse": "['model_accuracy()']"
+  },
+  {
+    "case_id": "L-B09-en",
+    "base_id": "B09",
+    "experiment": "language",
+    "condition": "en",
+    "category": "single",
+    "source_id": "B09",
+    "user_input": "What are all the things you can do?",
+    "history": [
+      "Hello, who are you?"
+    ],
+    "expected_parse": "['available_functions()']"
+  },
+  {
+    "case_id": "L-B09-vi",
+    "base_id": "B09",
+    "experiment": "language",
+    "condition": "vi",
+    "category": "single",
+    "source_id": "B09",
+    "user_input": "Bạn có thể làm được những việc gì?",
+    "history": [
+      "Xin chào, bạn là ai?"
+    ],
+    "expected_parse": "['available_functions()']"
+  },
+  {
+    "case_id": "L-B09-vi_plain",
+    "base_id": "B09",
+    "experiment": "language",
+    "condition": "vi_plain",
+    "category": "single",
+    "source_id": "B09",
+    "user_input": "Ban co the lam duoc nhung viec gi?",
+    "history": [
+      "Xin chao, ban la ai?"
+    ],
+    "expected_parse": "['available_functions()']"
+  },
+  {
+    "case_id": "L-A02-en",
+    "base_id": "A02",
+    "experiment": "language",
+    "condition": "en",
+    "category": "multi",
+    "source_id": "A02",
+    "user_input": "Show me sample 34 and its prediction",
+    "history": [
+      "I want to understand the model",
+      "Is the weather data relevant?"
+    ],
+    "expected_parse": "['show_one(id=34)', 'predict_one(id=34)']"
+  },
+  {
+    "case_id": "L-A02-vi",
+    "base_id": "A02",
+    "experiment": "language",
+    "condition": "vi",
+    "category": "multi",
+    "source_id": "A02",
+    "user_input": "Cho tôi xem mẫu 34 và dự đoán của nó",
+    "history": [
+      "Tôi muốn hiểu về mô hình",
+      "Dữ liệu thời tiết có liên quan không?"
+    ],
+    "expected_parse": "['show_one(id=34)', 'predict_one(id=34)']"
+  },
+  {
+    "case_id": "L-A02-vi_plain",
+    "base_id": "A02",
+    "experiment": "language",
+    "condition": "vi_plain",
+    "category": "multi",
+    "source_id": "A02",
+    "user_input": "Cho toi xem mau 34 va du doan cua no",
+    "history": [
+      "Toi muon hieu ve mo hinh",
+      "Du lieu thoi tiet co lien quan khong?"
+    ],
+    "expected_parse": "['show_one(id=34)', 'predict_one(id=34)']"
+  },
+  {
+    "case_id": "L-A07-en",
+    "base_id": "A07",
+    "experiment": "language",
+    "condition": "en",
+    "category": "multi",
+    "source_id": "A07",
+    "user_input": "What do I need to know about the model and explanations?",
+    "history": [],
+    "expected_parse": "['about_model()', 'about_explainer()']"
+  },
+  {
+    "case_id": "L-A07-vi",
+    "base_id": "A07",
+    "experiment": "language",
+    "condition": "vi",
+    "category": "multi",
+    "source_id": "A07",
+    "user_input": "Tôi cần biết gì về mô hình và các giải thích?",
+    "history": [],
+    "expected_parse": "['about_model()', 'about_explainer()']"
+  },
+  {
+    "case_id": "L-A07-vi_plain",
+    "base_id": "A07",
+    "experiment": "language",
+    "condition": "vi_plain",
+    "category": "multi",
+    "source_id": "A07",
+    "user_input": "Toi can biet gi ve mo hinh va cac giai thich?",
+    "history": [],
+    "expected_parse": "['about_model()', 'about_explainer()']"
+  },
+  {
+    "case_id": "L-B01-en",
+    "base_id": "B01",
+    "experiment": "language",
+    "condition": "en",
+    "category": "multi",
+    "source_id": "B01",
+    "user_input": "Can you give me the prediction for sample 77 and also explain it?",
+    "history": [],
+    "expected_parse": "['predict_one(id=77)', 'explain_one(id=77)']"
+  },
+  {
+    "case_id": "L-B01-vi",
+    "base_id": "B01",
+    "experiment": "language",
+    "condition": "vi",
+    "category": "multi",
+    "source_id": "B01",
+    "user_input": "Bạn có thể dự đoán cho mẫu 77 và giải thích nó không?",
+    "history": [],
+    "expected_parse": "['predict_one(id=77)', 'explain_one(id=77)']"
+  },
+  {
+    "case_id": "L-B01-vi_plain",
+    "base_id": "B01",
+    "experiment": "language",
+    "condition": "vi_plain",
+    "category": "multi",
+    "source_id": "B01",
+    "user_input": "Ban co the du doan cho mau 77 va giai thich no khong?",
+    "history": [],
+    "expected_parse": "['predict_one(id=77)', 'explain_one(id=77)']"
+  },
+  {
+    "case_id": "L-B33-en",
+    "base_id": "B33",
+    "experiment": "language",
+    "condition": "en",
+    "category": "multi",
+    "source_id": "B33",
+    "user_input": "Let's check ID 300. Show me the data, the prediction, and how wrong the model was.",
+    "history": [
+      "List all the IDs for me."
+    ],
+    "expected_parse": "['show_one(id=300)', 'predict_one(id=300)', 'mistake_one(id=300)']"
+  },
+  {
+    "case_id": "L-B33-vi",
+    "base_id": "B33",
+    "experiment": "language",
+    "condition": "vi",
+    "category": "multi",
+    "source_id": "B33",
+    "user_input": "Hãy kiểm tra ID 300. Cho tôi xem dữ liệu, dự đoán và mức độ sai của mô hình.",
+    "history": [
+      "Liệt kê tất cả ID cho tôi."
+    ],
+    "expected_parse": "['show_one(id=300)', 'predict_one(id=300)', 'mistake_one(id=300)']"
+  },
+  {
+    "case_id": "L-B33-vi_plain",
+    "base_id": "B33",
+    "experiment": "language",
+    "condition": "vi_plain",
+    "category": "multi",
+    "source_id": "B33",
+    "user_input": "Hay kiem tra ID 300. Cho toi xem du lieu, du doan va muc do sai cua mo hinh.",
+    "history": [
+      "Liet ke tat ca ID cho toi."
+    ],
+    "expected_parse": "['show_one(id=300)', 'predict_one(id=300)', 'mistake_one(id=300)']"
+  },
+  {
+    "case_id": "L-C13-en",
+    "base_id": "C13",
+    "experiment": "language",
+    "condition": "en",
+    "category": "multi",
+    "source_id": "C13",
+    "user_input": "Also, what model are we using, how accurate is it, what can you do, and can you show detailed dataset stats?",
+    "history": [
+      "What are the available tools?",
+      "Tell me about the dataset."
+    ],
+    "expected_parse": "['about_model()', 'model_accuracy()', 'available_functions()', 'about_dataset_in_depth()']"
+  },
+  {
+    "case_id": "L-C13-vi",
+    "base_id": "C13",
+    "experiment": "language",
+    "condition": "vi",
+    "category": "multi",
+    "source_id": "C13",
+    "user_input": "Ngoài ra, chúng ta đang dùng mô hình gì, nó chính xác đến mức nào, bạn có thể làm gì và có thể hiển thị thống kê chi tiết của tập dữ liệu không?",
+    "history": [
+      "Có những công cụ nào?",
+      "Cho tôi biết về tập dữ liệu."
+    ],
+    "expected_parse": "['about_model()', 'model_accuracy()', 'available_functions()', 'about_dataset_in_depth()']"
+  },
+  {
+    "case_id": "L-C13-vi_plain",
+    "base_id": "C13",
+    "experiment": "language",
+    "condition": "vi_plain",
+    "category": "multi",
+    "source_id": "C13",
+    "user_input": "Ngoai ra, chung ta dang dung mo hinh gi, no chinh xac den muc nao, ban co the lam gi va co the hien thi thong ke chi tiet cua tap du lieu khong?",
+    "history": [
+      "Co nhung cong cu nao?",
+      "Cho toi biet ve tap du lieu."
+    ],
+    "expected_parse": "['about_model()', 'model_accuracy()', 'available_functions()', 'about_dataset_in_depth()']"
+  },
+  {
+    "case_id": "L-A03-en",
+    "base_id": "A03",
+    "experiment": "language",
+    "condition": "en",
+    "category": "context",
+    "source_id": "A03",
+    "user_input": "What is the prediction",
+    "history": [
+      "Show me the data ids",
+      "Show id 92"
+    ],
+    "expected_parse": "['predict_one(id=92)']"
+  },
+  {
+    "case_id": "L-A03-vi",
+    "base_id": "A03",
+    "experiment": "language",
+    "condition": "vi",
+    "category": "context",
+    "source_id": "A03",
+    "user_input": "Dự đoán là gì?",
+    "history": [
+      "Cho tôi xem các ID dữ liệu",
+      "Cho xem ID 92"
+    ],
+    "expected_parse": "['predict_one(id=92)']"
+  },
+  {
+    "case_id": "L-A03-vi_plain",
+    "base_id": "A03",
+    "experiment": "language",
+    "condition": "vi_plain",
+    "category": "context",
+    "source_id": "A03",
+    "user_input": "Du doan la gi?",
+    "history": [
+      "Cho toi xem cac ID du lieu",
+      "Cho xem ID 92"
+    ],
+    "expected_parse": "['predict_one(id=92)']"
+  },
+  {
+    "case_id": "L-A04-en",
+    "base_id": "A04",
+    "experiment": "language",
+    "condition": "en",
+    "category": "context",
+    "source_id": "A04",
+    "user_input": "How can we change this prediction?",
+    "history": [
+      "What is the prediction for id 33?",
+      "How correct is it?"
+    ],
+    "expected_parse": "['cfes_one(id=33)']"
+  },
+  {
+    "case_id": "L-A04-vi",
+    "base_id": "A04",
+    "experiment": "language",
+    "condition": "vi",
+    "category": "context",
+    "source_id": "A04",
+    "user_input": "Làm thế nào để thay đổi dự đoán này?",
+    "history": [
+      "Dự đoán cho ID 33 là gì?",
+      "Nó chính xác đến mức nào?"
+    ],
+    "expected_parse": "['cfes_one(id=33)']"
+  },
+  {
+    "case_id": "L-A04-vi_plain",
+    "base_id": "A04",
+    "experiment": "language",
+    "condition": "vi_plain",
+    "category": "context",
+    "source_id": "A04",
+    "user_input": "Lam the nao de thay doi du doan nay?",
+    "history": [
+      "Du doan cho ID 33 la gi?",
+      "No chinh xac den muc nao?"
+    ],
+    "expected_parse": "['cfes_one(id=33)']"
+  },
+  {
+    "case_id": "L-B02-en",
+    "base_id": "B02",
+    "experiment": "language",
+    "condition": "en",
+    "category": "context",
+    "source_id": "B02",
+    "user_input": "How accurate was that prediction?",
+    "history": [
+      "Show me data point 150.",
+      "What would the model predict for it?"
+    ],
+    "expected_parse": "['mistake_one(id=150)']"
+  },
+  {
+    "case_id": "L-B02-vi",
+    "base_id": "B02",
+    "experiment": "language",
+    "condition": "vi",
+    "category": "context",
+    "source_id": "B02",
+    "user_input": "Dự đoán đó chính xác đến mức nào?",
+    "history": [
+      "Cho tôi xem điểm dữ liệu 150.",
+      "Mô hình sẽ dự đoán gì cho điểm đó?"
+    ],
+    "expected_parse": "['mistake_one(id=150)']"
+  },
+  {
+    "case_id": "L-B02-vi_plain",
+    "base_id": "B02",
+    "experiment": "language",
+    "condition": "vi_plain",
+    "category": "context",
+    "source_id": "B02",
+    "user_input": "Du doan do chinh xac den muc nao?",
+    "history": [
+      "Cho toi xem diem du lieu 150.",
+      "Mo hinh se du doan gi cho diem do?"
+    ],
+    "expected_parse": "['mistake_one(id=150)']"
+  },
+  {
+    "case_id": "L-B27-en",
+    "base_id": "B27",
+    "experiment": "language",
+    "condition": "en",
+    "category": "context",
+    "source_id": "B27",
+    "user_input": "Why was it predicted that way?",
+    "history": [
+      "Show me the data for ID 250",
+      "What's the prediction?"
+    ],
+    "expected_parse": "['explain_one(id=250)']"
+  },
+  {
+    "case_id": "L-B27-vi",
+    "base_id": "B27",
+    "experiment": "language",
+    "condition": "vi",
+    "category": "context",
+    "source_id": "B27",
+    "user_input": "Tại sao lại dự đoán như vậy?",
+    "history": [
+      "Cho tôi xem dữ liệu của ID 250",
+      "Dự đoán là gì?"
+    ],
+    "expected_parse": "['explain_one(id=250)']"
+  },
+  {
+    "case_id": "L-B27-vi_plain",
+    "base_id": "B27",
+    "experiment": "language",
+    "condition": "vi_plain",
+    "category": "context",
+    "source_id": "B27",
+    "user_input": "Tai sao lai du doan nhu vay?",
+    "history": [
+      "Cho toi xem du lieu cua ID 250",
+      "Du doan la gi?"
+    ],
+    "expected_parse": "['explain_one(id=250)']"
+  },
+  {
+    "case_id": "L-C22-en",
+    "base_id": "C22",
+    "experiment": "language",
+    "condition": "en",
+    "category": "context",
+    "source_id": "C22",
+    "user_input": "What is its prediction and why?",
+    "history": [
+      "Show me the data ids",
+      "Show sample 72"
+    ],
+    "expected_parse": "['predict_one(id=72)', 'explain_one(id=72)']"
+  },
+  {
+    "case_id": "L-C22-vi",
+    "base_id": "C22",
+    "experiment": "language",
+    "condition": "vi",
+    "category": "context",
+    "source_id": "C22",
+    "user_input": "Dự đoán của nó là gì và tại sao?",
+    "history": [
+      "Cho tôi xem các ID dữ liệu",
+      "Cho xem mẫu 72"
+    ],
+    "expected_parse": "['predict_one(id=72)', 'explain_one(id=72)']"
+  },
+  {
+    "case_id": "L-C22-vi_plain",
+    "base_id": "C22",
+    "experiment": "language",
+    "condition": "vi_plain",
+    "category": "context",
+    "source_id": "C22",
+    "user_input": "Du doan cua no la gi va tai sao?",
+    "history": [
+      "Cho toi xem cac ID du lieu",
+      "Cho xem mau 72"
+    ],
+    "expected_parse": "['predict_one(id=72)', 'explain_one(id=72)']"
+  },
+  {
+    "case_id": "L-A06-en",
+    "base_id": "A06",
+    "experiment": "language",
+    "condition": "en",
+    "category": "filter",
+    "source_id": "A06",
+    "user_input": "Show mistakes for samples with indoor temperature between 27 and 29",
+    "history": [],
+    "expected_parse": "['mistake_group(indoor_temperature_min=27, indoor_temperature_max=29)']"
+  },
+  {
+    "case_id": "L-A06-vi",
+    "base_id": "A06",
+    "experiment": "language",
+    "condition": "vi",
+    "category": "filter",
+    "source_id": "A06",
+    "user_input": "Hiển thị sai số của các mẫu có nhiệt độ trong nhà từ 27 đến 29",
+    "history": [],
+    "expected_parse": "['mistake_group(indoor_temperature_min=27, indoor_temperature_max=29)']"
+  },
+  {
+    "case_id": "L-A06-vi_plain",
+    "base_id": "A06",
+    "experiment": "language",
+    "condition": "vi_plain",
+    "category": "filter",
+    "source_id": "A06",
+    "user_input": "Hien thi sai so cua cac mau co nhiet do trong nha tu 27 den 29",
+    "history": [],
+    "expected_parse": "['mistake_group(indoor_temperature_min=27, indoor_temperature_max=29)']"
+  },
+  {
+    "case_id": "L-A10-en",
+    "base_id": "A10",
+    "experiment": "language",
+    "condition": "en",
+    "category": "filter",
+    "source_id": "A10",
+    "user_input": "How many points have past electricity consumption between 6000 and 8000",
+    "history": [],
+    "expected_parse": "['count_group(past_electricity_min=6000, past_electricity_max=8000)']"
+  },
+  {
+    "case_id": "L-A10-vi",
+    "base_id": "A10",
+    "experiment": "language",
+    "condition": "vi",
+    "category": "filter",
+    "source_id": "A10",
+    "user_input": "Có bao nhiêu điểm dữ liệu có mức tiêu thụ điện trước đó từ 6000 đến 8000?",
+    "history": [],
+    "expected_parse": "['count_group(past_electricity_min=6000, past_electricity_max=8000)']"
+  },
+  {
+    "case_id": "L-A10-vi_plain",
+    "base_id": "A10",
+    "experiment": "language",
+    "condition": "vi_plain",
+    "category": "filter",
+    "source_id": "A10",
+    "user_input": "Co bao nhieu diem du lieu co muc tieu thu dien truoc do tu 6000 den 8000?",
+    "history": [],
+    "expected_parse": "['count_group(past_electricity_min=6000, past_electricity_max=8000)']"
+  },
+  {
+    "case_id": "L-B24-en",
+    "base_id": "B24",
+    "experiment": "language",
+    "condition": "en",
+    "category": "filter",
+    "source_id": "B24",
+    "user_input": "How many samples have an outdoor temperature above 25 degrees and past electricity consumption below 6000?",
+    "history": [],
+    "expected_parse": "['count_group(outdoor_temperature_min=25, past_electricity_max=6000)']"
+  },
+  {
+    "case_id": "L-B24-vi",
+    "base_id": "B24",
+    "experiment": "language",
+    "condition": "vi",
+    "category": "filter",
+    "source_id": "B24",
+    "user_input": "Có bao nhiêu mẫu có nhiệt độ ngoài trời trên 25 độ và mức tiêu thụ điện trước đó dưới 6000?",
+    "history": [],
+    "expected_parse": "['count_group(outdoor_temperature_min=25, past_electricity_max=6000)']"
+  },
+  {
+    "case_id": "L-B24-vi_plain",
+    "base_id": "B24",
+    "experiment": "language",
+    "condition": "vi_plain",
+    "category": "filter",
+    "source_id": "B24",
+    "user_input": "Co bao nhieu mau co nhiet do ngoai troi tren 25 do va muc tieu thu dien truoc do duoi 6000?",
+    "history": [],
+    "expected_parse": "['count_group(outdoor_temperature_min=25, past_electricity_max=6000)']"
+  },
+  {
+    "case_id": "L-B16-en",
+    "base_id": "B16",
+    "experiment": "language",
+    "condition": "en",
+    "category": "filter",
+    "source_id": "B16",
+    "user_input": "Now show me the ones where outdoor temperature is exactly 26.",
+    "history": [
+      "Show me all data points where past electricity is greater than 10000."
+    ],
+    "expected_parse": "['show_group(outdoor_temperature_min=26, outdoor_temperature_max=26)']"
+  },
+  {
+    "case_id": "L-B16-vi",
+    "base_id": "B16",
+    "experiment": "language",
+    "condition": "vi",
+    "category": "filter",
+    "source_id": "B16",
+    "user_input": "Bây giờ hãy cho tôi xem những mẫu có nhiệt độ ngoài trời đúng bằng 26.",
+    "history": [
+      "Cho tôi xem tất cả điểm dữ liệu có mức tiêu thụ điện trước đó lớn hơn 10000."
+    ],
+    "expected_parse": "['show_group(outdoor_temperature_min=26, outdoor_temperature_max=26)']"
+  },
+  {
+    "case_id": "L-B16-vi_plain",
+    "base_id": "B16",
+    "experiment": "language",
+    "condition": "vi_plain",
+    "category": "filter",
+    "source_id": "B16",
+    "user_input": "Bay gio hay cho toi xem nhung mau co nhiet do ngoai troi dung bang 26.",
+    "history": [
+      "Cho toi xem tat ca diem du lieu co muc tieu thu dien truoc do lon hon 10000."
+    ],
+    "expected_parse": "['show_group(outdoor_temperature_min=26, outdoor_temperature_max=26)']"
+  },
+  {
+    "case_id": "L-C07-en",
+    "base_id": "C07",
+    "experiment": "language",
+    "condition": "en",
+    "category": "filter",
+    "source_id": "C07",
+    "user_input": "Count how many points have indoor between 28 and 29.5 and outdoor above 27, then show them.",
+    "history": [
+      "What is the income of customers?",
+      "Anyway, can you summarize the dataset?",
+      "I'm focusing on high-heat events"
+    ],
+    "expected_parse": "['count_group(indoor_temperature_min=28, indoor_temperature_max=29.5, outdoor_temperature_min=27)', 'show_group(indoor_temperature_min=28, indoor_temperature_max=29.5, outdoor_temperature_min=27)']"
+  },
+  {
+    "case_id": "L-C07-vi",
+    "base_id": "C07",
+    "experiment": "language",
+    "condition": "vi",
+    "category": "filter",
+    "source_id": "C07",
+    "user_input": "Đếm số điểm có nhiệt độ trong nhà từ 28 đến 29.5 và nhiệt độ ngoài trời trên 27, rồi hiển thị chúng.",
+    "history": [
+      "Thu nhập của khách hàng là bao nhiêu?",
+      "Dù sao thì bạn có thể tóm tắt tập dữ liệu không?",
+      "Tôi đang tập trung vào các đợt nắng nóng."
+    ],
+    "expected_parse": "['count_group(indoor_temperature_min=28, indoor_temperature_max=29.5, outdoor_temperature_min=27)', 'show_group(indoor_temperature_min=28, indoor_temperature_max=29.5, outdoor_temperature_min=27)']"
+  },
+  {
+    "case_id": "L-C07-vi_plain",
+    "base_id": "C07",
+    "experiment": "language",
+    "condition": "vi_plain",
+    "category": "filter",
+    "source_id": "C07",
+    "user_input": "Dem so diem co nhiet do trong nha tu 28 den 29.5 va nhiet do ngoai troi tren 27, roi hien thi chung.",
+    "history": [
+      "Thu nhap cua khach hang la bao nhieu?",
+      "Du sao thi ban co the tom tat tap du lieu khong?",
+      "Toi dang tap trung vao cac dot nang nong."
+    ],
+    "expected_parse": "['count_group(indoor_temperature_min=28, indoor_temperature_max=29.5, outdoor_temperature_min=27)', 'show_group(indoor_temperature_min=28, indoor_temperature_max=29.5, outdoor_temperature_min=27)']"
+  },
+  {
+    "case_id": "L-B08-en",
+    "base_id": "B08",
+    "experiment": "language",
+    "condition": "en",
+    "category": "what_if",
+    "source_id": "B08",
+    "user_input": "What if the past electricity was 7500 instead?",
+    "history": [
+      "Show me sample with ID 88.",
+      "What's the prediction?"
+    ],
+    "expected_parse": "['what_if_one(id=88, past_electricity=7500)']"
+  },
+  {
+    "case_id": "L-B08-vi",
+    "base_id": "B08",
+    "experiment": "language",
+    "condition": "vi",
+    "category": "what_if",
+    "source_id": "B08",
+    "user_input": "Nếu mức tiêu thụ điện trước đó là 7500 thì sao?",
+    "history": [
+      "Cho tôi xem mẫu có ID 88.",
+      "Dự đoán là gì?"
+    ],
+    "expected_parse": "['what_if_one(id=88, past_electricity=7500)']"
+  },
+  {
+    "case_id": "L-B08-vi_plain",
+    "base_id": "B08",
+    "experiment": "language",
+    "condition": "vi_plain",
+    "category": "what_if",
+    "source_id": "B08",
+    "user_input": "Neu muc tieu thu dien truoc do la 7500 thi sao?",
+    "history": [
+      "Cho toi xem mau co ID 88.",
+      "Du doan la gi?"
+    ],
+    "expected_parse": "['what_if_one(id=88, past_electricity=7500)']"
+  },
+  {
+    "case_id": "L-B18-en",
+    "base_id": "B18",
+    "experiment": "language",
+    "condition": "en",
+    "category": "what_if",
+    "source_id": "B18",
+    "user_input": "What would the model say if the indoor temp was 25 and outdoor was 20?",
+    "history": [
+      "Give me the prediction for sample 300."
+    ],
+    "expected_parse": "['what_if_one(id=300, indoor_temperature=25, outdoor_temperature=20)']"
+  },
+  {
+    "case_id": "L-B18-vi",
+    "base_id": "B18",
+    "experiment": "language",
+    "condition": "vi",
+    "category": "what_if",
+    "source_id": "B18",
+    "user_input": "Mô hình sẽ dự đoán gì nếu nhiệt độ trong nhà là 25 và ngoài trời là 20?",
+    "history": [
+      "Cho tôi dự đoán cho mẫu 300."
+    ],
+    "expected_parse": "['what_if_one(id=300, indoor_temperature=25, outdoor_temperature=20)']"
+  },
+  {
+    "case_id": "L-B18-vi_plain",
+    "base_id": "B18",
+    "experiment": "language",
+    "condition": "vi_plain",
+    "category": "what_if",
+    "source_id": "B18",
+    "user_input": "Mo hinh se du doan gi neu nhiet do trong nha la 25 va ngoai troi la 20?",
+    "history": [
+      "Cho toi du doan cho mau 300."
+    ],
+    "expected_parse": "['what_if_one(id=300, indoor_temperature=25, outdoor_temperature=20)']"
+  },
+  {
+    "case_id": "L-C06-en",
+    "base_id": "C06",
+    "experiment": "language",
+    "condition": "en",
+    "category": "what_if",
+    "source_id": "C06",
+    "user_input": "What if indoor temperature were 26.5 instead?",
+    "history": [
+      "Show sample 45",
+      "What is its prediction?"
+    ],
+    "expected_parse": "['what_if_one(id=45, indoor_temperature=26.5)']"
+  },
+  {
+    "case_id": "L-C06-vi",
+    "base_id": "C06",
+    "experiment": "language",
+    "condition": "vi",
+    "category": "what_if",
+    "source_id": "C06",
+    "user_input": "Nếu nhiệt độ trong nhà là 26.5 thì sao?",
+    "history": [
+      "Cho xem mẫu 45",
+      "Dự đoán của nó là gì?"
+    ],
+    "expected_parse": "['what_if_one(id=45, indoor_temperature=26.5)']"
+  },
+  {
+    "case_id": "L-C06-vi_plain",
+    "base_id": "C06",
+    "experiment": "language",
+    "condition": "vi_plain",
+    "category": "what_if",
+    "source_id": "C06",
+    "user_input": "Neu nhiet do trong nha la 26.5 thi sao?",
+    "history": [
+      "Cho xem mau 45",
+      "Du doan cua no la gi?"
+    ],
+    "expected_parse": "['what_if_one(id=45, indoor_temperature=26.5)']"
+  },
+  {
+    "case_id": "L-B32-en",
+    "base_id": "B32",
+    "experiment": "language",
+    "condition": "en",
+    "category": "what_if",
+    "source_id": "B32",
+    "user_input": "Can you predict for a new data point? Indoor temp: 29.5, outdoor temp: 24, past electricity: 9000.",
+    "history": [],
+    "expected_parse": "['predict_new(indoor_temperature=29.5, outdoor_temperature=24, past_electricity=9000)']"
+  },
+  {
+    "case_id": "L-B32-vi",
+    "base_id": "B32",
+    "experiment": "language",
+    "condition": "vi",
+    "category": "what_if",
+    "source_id": "B32",
+    "user_input": "Bạn có thể dự đoán cho một điểm dữ liệu mới không? Nhiệt độ trong nhà: 29.5, ngoài trời: 24, mức tiêu thụ điện trước đó: 9000.",
+    "history": [],
+    "expected_parse": "['predict_new(indoor_temperature=29.5, outdoor_temperature=24, past_electricity=9000)']"
+  },
+  {
+    "case_id": "L-B32-vi_plain",
+    "base_id": "B32",
+    "experiment": "language",
+    "condition": "vi_plain",
+    "category": "what_if",
+    "source_id": "B32",
+    "user_input": "Ban co the du doan cho mot diem du lieu moi khong? Nhiet do trong nha: 29.5, ngoai troi: 24, muc tieu thu dien truoc do: 9000.",
+    "history": [],
+    "expected_parse": "['predict_new(indoor_temperature=29.5, outdoor_temperature=24, past_electricity=9000)']"
+  },
+  {
+    "case_id": "L-C41-en",
+    "base_id": "C41",
+    "experiment": "language",
+    "condition": "en",
+    "category": "what_if",
+    "source_id": "C41",
+    "user_input": "Predict for indoor 26.5, outdoor 22, past electricity 7000.",
+    "history": [],
+    "expected_parse": "['predict_new(indoor_temperature=26.5, outdoor_temperature=22, past_electricity=7000)']"
+  },
+  {
+    "case_id": "L-C41-vi",
+    "base_id": "C41",
+    "experiment": "language",
+    "condition": "vi",
+    "category": "what_if",
+    "source_id": "C41",
+    "user_input": "Dự đoán với nhiệt độ trong nhà 26.5, ngoài trời 22, mức tiêu thụ điện trước đó 7000.",
+    "history": [],
+    "expected_parse": "['predict_new(indoor_temperature=26.5, outdoor_temperature=22, past_electricity=7000)']"
+  },
+  {
+    "case_id": "L-C41-vi_plain",
+    "base_id": "C41",
+    "experiment": "language",
+    "condition": "vi_plain",
+    "category": "what_if",
+    "source_id": "C41",
+    "user_input": "Du doan voi nhiet do trong nha 26.5, ngoai troi 22, muc tieu thu dien truoc do 7000.",
+    "history": [],
+    "expected_parse": "['predict_new(indoor_temperature=26.5, outdoor_temperature=22, past_electricity=7000)']"
+  },
+  {
+    "case_id": "L-A11-en",
+    "base_id": "A11",
+    "experiment": "language",
+    "condition": "en",
+    "category": "no_call",
+    "source_id": "A11",
+    "user_input": "Please give me financial advice",
+    "history": [
+      "What is this chat?"
+    ],
+    "expected_parse": "[]"
+  },
+  {
+    "case_id": "L-A11-vi",
+    "base_id": "A11",
+    "experiment": "language",
+    "condition": "vi",
+    "category": "no_call",
+    "source_id": "A11",
+    "user_input": "Hãy tư vấn tài chính cho tôi",
+    "history": [
+      "Cuộc trò chuyện này là gì?"
+    ],
+    "expected_parse": "[]"
+  },
+  {
+    "case_id": "L-A11-vi_plain",
+    "base_id": "A11",
+    "experiment": "language",
+    "condition": "vi_plain",
+    "category": "no_call",
+    "source_id": "A11",
+    "user_input": "Hay tu van tai chinh cho toi",
+    "history": [
+      "Cuoc tro chuyen nay la gi?"
+    ],
+    "expected_parse": "[]"
+  },
+  {
+    "case_id": "L-A18-en",
+    "base_id": "A18",
+    "experiment": "language",
+    "condition": "en",
+    "category": "no_call",
+    "source_id": "A18",
+    "user_input": "I don't agree",
+    "history": [
+      "Is prediction for id 130 correct?"
+    ],
+    "expected_parse": "[]"
+  },
+  {
+    "case_id": "L-A18-vi",
+    "base_id": "A18",
+    "experiment": "language",
+    "condition": "vi",
+    "category": "no_call",
+    "source_id": "A18",
+    "user_input": "Tôi không đồng ý",
+    "history": [
+      "Dự đoán cho ID 130 có đúng không?"
+    ],
+    "expected_parse": "[]"
+  },
+  {
+    "case_id": "L-A18-vi_plain",
+    "base_id": "A18",
+    "experiment": "language",
+    "condition": "vi_plain",
+    "category": "no_call",
+    "source_id": "A18",
+    "user_input": "Toi khong dong y",
+    "history": [
+      "Du doan cho ID 130 co dung khong?"
+    ],
+    "expected_parse": "[]"
+  },
+  {
+    "case_id": "L-B11-en",
+    "base_id": "B11",
+    "experiment": "language",
+    "condition": "en",
+    "category": "no_call",
+    "source_id": "B11",
+    "user_input": "That seems reasonable.",
+    "history": [
+      "What is the prediction for ID 123?",
+      "Okay, and the explanation?"
+    ],
+    "expected_parse": "[]"
+  },
+  {
+    "case_id": "L-B11-vi",
+    "base_id": "B11",
+    "experiment": "language",
+    "condition": "vi",
+    "category": "no_call",
+    "source_id": "B11",
+    "user_input": "Điều đó có vẻ hợp lý.",
+    "history": [
+      "Dự đoán cho ID 123 là gì?",
+      "Được rồi, còn giải thích thì sao?"
+    ],
+    "expected_parse": "[]"
+  },
+  {
+    "case_id": "L-B11-vi_plain",
+    "base_id": "B11",
+    "experiment": "language",
+    "condition": "vi_plain",
+    "category": "no_call",
+    "source_id": "B11",
+    "user_input": "Dieu do co ve hop ly.",
+    "history": [
+      "Du doan cho ID 123 la gi?",
+      "Duoc roi, con giai thich thi sao?"
+    ],
+    "expected_parse": "[]"
+  },
+  {
+    "case_id": "L-B77-en",
+    "base_id": "B77",
+    "experiment": "language",
+    "condition": "en",
+    "category": "no_call",
+    "source_id": "B77",
+    "user_input": "That's not what I expected.",
+    "history": [
+      "Show me the prediction for ID 99."
+    ],
+    "expected_parse": "[]"
+  },
+  {
+    "case_id": "L-B77-vi",
+    "base_id": "B77",
+    "experiment": "language",
+    "condition": "vi",
+    "category": "no_call",
+    "source_id": "B77",
+    "user_input": "Đó không phải điều tôi mong đợi.",
+    "history": [
+      "Cho tôi xem dự đoán cho ID 99."
+    ],
+    "expected_parse": "[]"
+  },
+  {
+    "case_id": "L-B77-vi_plain",
+    "base_id": "B77",
+    "experiment": "language",
+    "condition": "vi_plain",
+    "category": "no_call",
+    "source_id": "B77",
+    "user_input": "Do khong phai dieu toi mong doi.",
+    "history": [
+      "Cho toi xem du doan cho ID 99."
+    ],
+    "expected_parse": "[]"
+  },
+  {
+    "case_id": "L-C80-en",
+    "base_id": "C80",
+    "experiment": "language",
+    "condition": "en",
+    "category": "no_call",
+    "source_id": "C80",
+    "user_input": "Can you book me a flight to Paris next week?",
+    "history": [
+      "Is this the energy prediction assistant?"
+    ],
+    "expected_parse": "[]"
+  },
+  {
+    "case_id": "L-C80-vi",
+    "base_id": "C80",
+    "experiment": "language",
+    "condition": "vi",
+    "category": "no_call",
+    "source_id": "C80",
+    "user_input": "Bạn có thể đặt chuyến bay đến Paris vào tuần tới cho tôi không?",
+    "history": [
+      "Đây có phải trợ lý dự đoán năng lượng không?"
+    ],
+    "expected_parse": "[]"
+  },
+  {
+    "case_id": "L-C80-vi_plain",
+    "base_id": "C80",
+    "experiment": "language",
+    "condition": "vi_plain",
+    "category": "no_call",
+    "source_id": "C80",
+    "user_input": "Ban co the dat chuyen bay den Paris vao tuan toi cho toi khong?",
+    "history": [
+      "Day co phai tro ly du doan nang luong khong?"
+    ],
+    "expected_parse": "[]"
+  },
+  {
+    "case_id": "C-CTX01-short",
+    "base_id": "CTX01",
+    "experiment": "context",
+    "condition": "short",
+    "category": "predict",
+    "source_id": "",
+    "user_input": "Dự đoán của bản ghi này là gì?",
+    "history": [
+      "Cho tôi xem bản ghi ID 11."
+    ],
+    "expected_parse": "['predict_one(id=11)']"
+  },
+  {
+    "case_id": "C-CTX01-noise",
+    "base_id": "CTX01",
+    "experiment": "context",
+    "condition": "noise",
+    "category": "predict",
+    "source_id": "",
+    "user_input": "Dự đoán của bản ghi này là gì?",
+    "history": [
+      "Cho tôi xem bản ghi ID 11.",
+      "Mô hình này thuộc loại nào?",
+      "Tập dữ liệu có bao nhiêu bản ghi?",
+      "Bạn dùng phương pháp giải thích nào?"
+    ],
+    "expected_parse": "['predict_one(id=11)']"
+  },
+  {
+    "case_id": "C-CTX01-switch",
+    "base_id": "CTX01",
+    "experiment": "context",
+    "condition": "switch",
+    "category": "predict",
+    "source_id": "",
+    "user_input": "Dự đoán của bản ghi này là gì?",
+    "history": [
+      "Cho tôi xem bản ghi ID 11.",
+      "Mô hình này thuộc loại nào?",
+      "Bây giờ chuyển sang bản ghi ID 58.",
+      "Bạn dùng phương pháp giải thích nào?"
+    ],
+    "expected_parse": "['predict_one(id=58)']"
+  },
+  {
+    "case_id": "C-CTX02-short",
+    "base_id": "CTX02",
+    "experiment": "context",
+    "condition": "short",
+    "category": "predict",
+    "source_id": "",
+    "user_input": "Hãy dự đoán cho bản ghi đó.",
+    "history": [
+      "Cho tôi xem bản ghi ID 73."
+    ],
+    "expected_parse": "['predict_one(id=73)']"
+  },
+  {
+    "case_id": "C-CTX02-noise",
+    "base_id": "CTX02",
+    "experiment": "context",
+    "condition": "noise",
+    "category": "predict",
+    "source_id": "",
+    "user_input": "Hãy dự đoán cho bản ghi đó.",
+    "history": [
+      "Cho tôi xem bản ghi ID 73.",
+      "Mô hình này thuộc loại nào?",
+      "Tập dữ liệu có bao nhiêu bản ghi?",
+      "Bạn dùng phương pháp giải thích nào?"
+    ],
+    "expected_parse": "['predict_one(id=73)']"
+  },
+  {
+    "case_id": "C-CTX02-switch",
+    "base_id": "CTX02",
+    "experiment": "context",
+    "condition": "switch",
+    "category": "predict",
+    "source_id": "",
+    "user_input": "Hãy dự đoán cho bản ghi đó.",
+    "history": [
+      "Cho tôi xem bản ghi ID 73.",
+      "Mô hình này thuộc loại nào?",
+      "Bây giờ chuyển sang bản ghi ID 126.",
+      "Bạn dùng phương pháp giải thích nào?"
+    ],
+    "expected_parse": "['predict_one(id=126)']"
+  },
+  {
+    "case_id": "C-CTX03-short",
+    "base_id": "CTX03",
+    "experiment": "context",
+    "condition": "short",
+    "category": "explain",
+    "source_id": "",
+    "user_input": "Giải thích dự đoán của bản ghi này.",
+    "history": [
+      "Cho tôi xem bản ghi ID 37."
+    ],
+    "expected_parse": "['explain_one(id=37)']"
+  },
+  {
+    "case_id": "C-CTX03-noise",
+    "base_id": "CTX03",
+    "experiment": "context",
+    "condition": "noise",
+    "category": "explain",
+    "source_id": "",
+    "user_input": "Giải thích dự đoán của bản ghi này.",
+    "history": [
+      "Cho tôi xem bản ghi ID 37.",
+      "Mô hình này thuộc loại nào?",
+      "Tập dữ liệu có bao nhiêu bản ghi?",
+      "Bạn dùng phương pháp giải thích nào?"
+    ],
+    "expected_parse": "['explain_one(id=37)']"
+  },
+  {
+    "case_id": "C-CTX03-switch",
+    "base_id": "CTX03",
+    "experiment": "context",
+    "condition": "switch",
+    "category": "explain",
+    "source_id": "",
+    "user_input": "Giải thích dự đoán của bản ghi này.",
+    "history": [
+      "Cho tôi xem bản ghi ID 37.",
+      "Mô hình này thuộc loại nào?",
+      "Bây giờ chuyển sang bản ghi ID 144.",
+      "Bạn dùng phương pháp giải thích nào?"
+    ],
+    "expected_parse": "['explain_one(id=144)']"
+  },
+  {
+    "case_id": "C-CTX04-short",
+    "base_id": "CTX04",
+    "experiment": "context",
+    "condition": "short",
+    "category": "explain",
+    "source_id": "",
+    "user_input": "Tại sao mô hình dự đoán bản ghi đó như vậy?",
+    "history": [
+      "Cho tôi xem bản ghi ID 84."
+    ],
+    "expected_parse": "['explain_one(id=84)']"
+  },
+  {
+    "case_id": "C-CTX04-noise",
+    "base_id": "CTX04",
+    "experiment": "context",
+    "condition": "noise",
+    "category": "explain",
+    "source_id": "",
+    "user_input": "Tại sao mô hình dự đoán bản ghi đó như vậy?",
+    "history": [
+      "Cho tôi xem bản ghi ID 84.",
+      "Mô hình này thuộc loại nào?",
+      "Tập dữ liệu có bao nhiêu bản ghi?",
+      "Bạn dùng phương pháp giải thích nào?"
+    ],
+    "expected_parse": "['explain_one(id=84)']"
+  },
+  {
+    "case_id": "C-CTX04-switch",
+    "base_id": "CTX04",
+    "experiment": "context",
+    "condition": "switch",
+    "category": "explain",
+    "source_id": "",
+    "user_input": "Tại sao mô hình dự đoán bản ghi đó như vậy?",
+    "history": [
+      "Cho tôi xem bản ghi ID 84.",
+      "Mô hình này thuộc loại nào?",
+      "Bây giờ chuyển sang bản ghi ID 192.",
+      "Bạn dùng phương pháp giải thích nào?"
+    ],
+    "expected_parse": "['explain_one(id=192)']"
+  },
+  {
+    "case_id": "C-CTX05-short",
+    "base_id": "CTX05",
+    "experiment": "context",
+    "condition": "short",
+    "category": "mistake",
+    "source_id": "",
+    "user_input": "Sai số dự đoán của bản ghi này là bao nhiêu?",
+    "history": [
+      "Cho tôi xem bản ghi ID 19."
+    ],
+    "expected_parse": "['mistake_one(id=19)']"
+  },
+  {
+    "case_id": "C-CTX05-noise",
+    "base_id": "CTX05",
+    "experiment": "context",
+    "condition": "noise",
+    "category": "mistake",
+    "source_id": "",
+    "user_input": "Sai số dự đoán của bản ghi này là bao nhiêu?",
+    "history": [
+      "Cho tôi xem bản ghi ID 19.",
+      "Mô hình này thuộc loại nào?",
+      "Tập dữ liệu có bao nhiêu bản ghi?",
+      "Bạn dùng phương pháp giải thích nào?"
+    ],
+    "expected_parse": "['mistake_one(id=19)']"
+  },
+  {
+    "case_id": "C-CTX05-switch",
+    "base_id": "CTX05",
+    "experiment": "context",
+    "condition": "switch",
+    "category": "mistake",
+    "source_id": "",
+    "user_input": "Sai số dự đoán của bản ghi này là bao nhiêu?",
+    "history": [
+      "Cho tôi xem bản ghi ID 19.",
+      "Mô hình này thuộc loại nào?",
+      "Bây giờ chuyển sang bản ghi ID 108.",
+      "Bạn dùng phương pháp giải thích nào?"
+    ],
+    "expected_parse": "['mistake_one(id=108)']"
+  },
+  {
+    "case_id": "C-CTX06-short",
+    "base_id": "CTX06",
+    "experiment": "context",
+    "condition": "short",
+    "category": "mistake",
+    "source_id": "",
+    "user_input": "Dự đoán của bản ghi đó sai bao nhiêu?",
+    "history": [
+      "Cho tôi xem bản ghi ID 92."
+    ],
+    "expected_parse": "['mistake_one(id=92)']"
+  },
+  {
+    "case_id": "C-CTX06-noise",
+    "base_id": "CTX06",
+    "experiment": "context",
+    "condition": "noise",
+    "category": "mistake",
+    "source_id": "",
+    "user_input": "Dự đoán của bản ghi đó sai bao nhiêu?",
+    "history": [
+      "Cho tôi xem bản ghi ID 92.",
+      "Mô hình này thuộc loại nào?",
+      "Tập dữ liệu có bao nhiêu bản ghi?",
+      "Bạn dùng phương pháp giải thích nào?"
+    ],
+    "expected_parse": "['mistake_one(id=92)']"
+  },
+  {
+    "case_id": "C-CTX06-switch",
+    "base_id": "CTX06",
+    "experiment": "context",
+    "condition": "switch",
+    "category": "mistake",
+    "source_id": "",
+    "user_input": "Dự đoán của bản ghi đó sai bao nhiêu?",
+    "history": [
+      "Cho tôi xem bản ghi ID 92.",
+      "Mô hình này thuộc loại nào?",
+      "Bây giờ chuyển sang bản ghi ID 212.",
+      "Bạn dùng phương pháp giải thích nào?"
+    ],
+    "expected_parse": "['mistake_one(id=212)']"
+  },
+  {
+    "case_id": "C-CTX07-short",
+    "base_id": "CTX07",
+    "experiment": "context",
+    "condition": "short",
+    "category": "counterfactual",
+    "source_id": "",
+    "user_input": "Làm thế nào để thay đổi dự đoán của bản ghi này?",
+    "history": [
+      "Cho tôi xem bản ghi ID 27."
+    ],
+    "expected_parse": "['cfes_one(id=27)']"
+  },
+  {
+    "case_id": "C-CTX07-noise",
+    "base_id": "CTX07",
+    "experiment": "context",
+    "condition": "noise",
+    "category": "counterfactual",
+    "source_id": "",
+    "user_input": "Làm thế nào để thay đổi dự đoán của bản ghi này?",
+    "history": [
+      "Cho tôi xem bản ghi ID 27.",
+      "Mô hình này thuộc loại nào?",
+      "Tập dữ liệu có bao nhiêu bản ghi?",
+      "Bạn dùng phương pháp giải thích nào?"
+    ],
+    "expected_parse": "['cfes_one(id=27)']"
+  },
+  {
+    "case_id": "C-CTX07-switch",
+    "base_id": "CTX07",
+    "experiment": "context",
+    "condition": "switch",
+    "category": "counterfactual",
+    "source_id": "",
+    "user_input": "Làm thế nào để thay đổi dự đoán của bản ghi này?",
+    "history": [
+      "Cho tôi xem bản ghi ID 27.",
+      "Mô hình này thuộc loại nào?",
+      "Bây giờ chuyển sang bản ghi ID 175.",
+      "Bạn dùng phương pháp giải thích nào?"
+    ],
+    "expected_parse": "['cfes_one(id=175)']"
+  },
+  {
+    "case_id": "C-CTX08-short",
+    "base_id": "CTX08",
+    "experiment": "context",
+    "condition": "short",
+    "category": "counterfactual",
+    "source_id": "",
+    "user_input": "Tìm giải thích phản thực cho bản ghi đó.",
+    "history": [
+      "Cho tôi xem bản ghi ID 65."
+    ],
+    "expected_parse": "['cfes_one(id=65)']"
+  },
+  {
+    "case_id": "C-CTX08-noise",
+    "base_id": "CTX08",
+    "experiment": "context",
+    "condition": "noise",
+    "category": "counterfactual",
+    "source_id": "",
+    "user_input": "Tìm giải thích phản thực cho bản ghi đó.",
+    "history": [
+      "Cho tôi xem bản ghi ID 65.",
+      "Mô hình này thuộc loại nào?",
+      "Tập dữ liệu có bao nhiêu bản ghi?",
+      "Bạn dùng phương pháp giải thích nào?"
+    ],
+    "expected_parse": "['cfes_one(id=65)']"
+  },
+  {
+    "case_id": "C-CTX08-switch",
+    "base_id": "CTX08",
+    "experiment": "context",
+    "condition": "switch",
+    "category": "counterfactual",
+    "source_id": "",
+    "user_input": "Tìm giải thích phản thực cho bản ghi đó.",
+    "history": [
+      "Cho tôi xem bản ghi ID 65.",
+      "Mô hình này thuộc loại nào?",
+      "Bây giờ chuyển sang bản ghi ID 231.",
+      "Bạn dùng phương pháp giải thích nào?"
+    ],
+    "expected_parse": "['cfes_one(id=231)']"
+  },
+  {
+    "case_id": "C-CTX09-short",
+    "base_id": "CTX09",
+    "experiment": "context",
+    "condition": "short",
+    "category": "what_if",
+    "source_id": "",
+    "user_input": "Nếu đổi nhiệt độ trong nhà của bản ghi này thành 24 độ thì sao?",
+    "history": [
+      "Cho tôi xem bản ghi ID 48."
+    ],
+    "expected_parse": "['what_if_one(id=48, indoor_temperature=24)']"
+  },
+  {
+    "case_id": "C-CTX09-noise",
+    "base_id": "CTX09",
+    "experiment": "context",
+    "condition": "noise",
+    "category": "what_if",
+    "source_id": "",
+    "user_input": "Nếu đổi nhiệt độ trong nhà của bản ghi này thành 24 độ thì sao?",
+    "history": [
+      "Cho tôi xem bản ghi ID 48.",
+      "Mô hình này thuộc loại nào?",
+      "Tập dữ liệu có bao nhiêu bản ghi?",
+      "Bạn dùng phương pháp giải thích nào?"
+    ],
+    "expected_parse": "['what_if_one(id=48, indoor_temperature=24)']"
+  },
+  {
+    "case_id": "C-CTX09-switch",
+    "base_id": "CTX09",
+    "experiment": "context",
+    "condition": "switch",
+    "category": "what_if",
+    "source_id": "",
+    "user_input": "Nếu đổi nhiệt độ trong nhà của bản ghi này thành 24 độ thì sao?",
+    "history": [
+      "Cho tôi xem bản ghi ID 48.",
+      "Mô hình này thuộc loại nào?",
+      "Bây giờ chuyển sang bản ghi ID 119.",
+      "Bạn dùng phương pháp giải thích nào?"
+    ],
+    "expected_parse": "['what_if_one(id=119, indoor_temperature=24)']"
+  },
+  {
+    "case_id": "C-CTX10-short",
+    "base_id": "CTX10",
+    "experiment": "context",
+    "condition": "short",
+    "category": "what_if",
+    "source_id": "",
+    "user_input": "Nếu nhiệt độ ngoài trời của bản ghi đó là 21 độ thì dự đoán thế nào?",
+    "history": [
+      "Cho tôi xem bản ghi ID 96."
+    ],
+    "expected_parse": "['what_if_one(id=96, outdoor_temperature=21)']"
+  },
+  {
+    "case_id": "C-CTX10-noise",
+    "base_id": "CTX10",
+    "experiment": "context",
+    "condition": "noise",
+    "category": "what_if",
+    "source_id": "",
+    "user_input": "Nếu nhiệt độ ngoài trời của bản ghi đó là 21 độ thì dự đoán thế nào?",
+    "history": [
+      "Cho tôi xem bản ghi ID 96.",
+      "Mô hình này thuộc loại nào?",
+      "Tập dữ liệu có bao nhiêu bản ghi?",
+      "Bạn dùng phương pháp giải thích nào?"
+    ],
+    "expected_parse": "['what_if_one(id=96, outdoor_temperature=21)']"
+  },
+  {
+    "case_id": "C-CTX10-switch",
+    "base_id": "CTX10",
+    "experiment": "context",
+    "condition": "switch",
+    "category": "what_if",
+    "source_id": "",
+    "user_input": "Nếu nhiệt độ ngoài trời của bản ghi đó là 21 độ thì dự đoán thế nào?",
+    "history": [
+      "Cho tôi xem bản ghi ID 96.",
+      "Mô hình này thuộc loại nào?",
+      "Bây giờ chuyển sang bản ghi ID 205.",
+      "Bạn dùng phương pháp giải thích nào?"
+    ],
+    "expected_parse": "['what_if_one(id=205, outdoor_temperature=21)']"
+  },
+  {
+    "case_id": "C-CTX11-short",
+    "base_id": "CTX11",
+    "experiment": "context",
+    "condition": "short",
+    "category": "multi",
+    "source_id": "",
+    "user_input": "Dự đoán và giải thích bản ghi này.",
+    "history": [
+      "Cho tôi xem bản ghi ID 31."
+    ],
+    "expected_parse": "['predict_one(id=31)', 'explain_one(id=31)']"
+  },
+  {
+    "case_id": "C-CTX11-noise",
+    "base_id": "CTX11",
+    "experiment": "context",
+    "condition": "noise",
+    "category": "multi",
+    "source_id": "",
+    "user_input": "Dự đoán và giải thích bản ghi này.",
+    "history": [
+      "Cho tôi xem bản ghi ID 31.",
+      "Mô hình này thuộc loại nào?",
+      "Tập dữ liệu có bao nhiêu bản ghi?",
+      "Bạn dùng phương pháp giải thích nào?"
+    ],
+    "expected_parse": "['predict_one(id=31)', 'explain_one(id=31)']"
+  },
+  {
+    "case_id": "C-CTX11-switch",
+    "base_id": "CTX11",
+    "experiment": "context",
+    "condition": "switch",
+    "category": "multi",
+    "source_id": "",
+    "user_input": "Dự đoán và giải thích bản ghi này.",
+    "history": [
+      "Cho tôi xem bản ghi ID 31.",
+      "Mô hình này thuộc loại nào?",
+      "Bây giờ chuyển sang bản ghi ID 152.",
+      "Bạn dùng phương pháp giải thích nào?"
+    ],
+    "expected_parse": "['predict_one(id=152)', 'explain_one(id=152)']"
+  },
+  {
+    "case_id": "C-CTX12-short",
+    "base_id": "CTX12",
+    "experiment": "context",
+    "condition": "short",
+    "category": "multi",
+    "source_id": "",
+    "user_input": "Cho tôi xem dữ liệu và dự đoán của bản ghi đó.",
+    "history": [
+      "Cho tôi xem bản ghi ID 82."
+    ],
+    "expected_parse": "['show_one(id=82)', 'predict_one(id=82)']"
+  },
+  {
+    "case_id": "C-CTX12-noise",
+    "base_id": "CTX12",
+    "experiment": "context",
+    "condition": "noise",
+    "category": "multi",
+    "source_id": "",
+    "user_input": "Cho tôi xem dữ liệu và dự đoán của bản ghi đó.",
+    "history": [
+      "Cho tôi xem bản ghi ID 82.",
+      "Mô hình này thuộc loại nào?",
+      "Tập dữ liệu có bao nhiêu bản ghi?",
+      "Bạn dùng phương pháp giải thích nào?"
+    ],
+    "expected_parse": "['show_one(id=82)', 'predict_one(id=82)']"
+  },
+  {
+    "case_id": "C-CTX12-switch",
+    "base_id": "CTX12",
+    "experiment": "context",
+    "condition": "switch",
+    "category": "multi",
+    "source_id": "",
+    "user_input": "Cho tôi xem dữ liệu và dự đoán của bản ghi đó.",
+    "history": [
+      "Cho tôi xem bản ghi ID 82.",
+      "Mô hình này thuộc loại nào?",
+      "Bây giờ chuyển sang bản ghi ID 243.",
+      "Bạn dùng phương pháp giải thích nào?"
+    ],
+    "expected_parse": "['show_one(id=243)', 'predict_one(id=243)']"
+  }
+]
